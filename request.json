@@ -1,11 +1,11 @@
 {
- "id": "2026-11-28-1841-catchup",
+ "id": "2026-11-28-2241-scifi",
  "region": "IN", "compare_region": "US", "shorts_only": true,
- "youtube_queries": ["hit by a meteorite","only person hit by a meteorite shorts","has anyone been hit by a meteorite","brine pool red sea","underwater lake of death shorts","el nino 2026","super el nino shorts","crows roost mystery","curiosity rover mount sharp","meteorite kills man india","meteorite","el nino california sharks"],
- "suggest": ["hit by a meteorite","has anyone been hit by","brine pool","lake of death","super el nino","el nino 2026","meteorite","crows"],
- "reddit_queries": ["hit by meteorite","brine pool","super el nino","crows roost"],
+ "youtube_queries": ["what if earth stopped orbiting the sun","earth falls into the sun shorts","what if earth had two suns","two suns shorts","what if a carrington solar storm hit today","solar storm hits earth shorts","what if apophis hit earth","apophis 2029 shorts","what if gravity disappeared for 5 seconds","what if earth was closer to the sun shorts","agar prithvi suraj ke paas hoti","what if earth and mars swapped"],
+ "suggest": ["what if earth stopped orbiting","what if earth had two suns","what if a solar storm hit","what if apophis","what if earth fell into","agar dharti","what if earth was closer"],
+ "reddit_queries": ["earth stopped orbiting the sun","two suns earth","carrington event today","apophis 2029"],
  "trends_geo": ["US","IN","GB"],
  "wiki_top": true, "wiki_top_langs": ["hi"],
- "wiki_articles": ["Ann Hodges","Sylacauga (meteorite)","Meteorite","Brine pool","El Niño","2026–27 El Niño event","American crow","Curiosity (rover)","Swift Observatory"],
+ "wiki_articles": ["Carrington Event","99942 Apophis","Binary star","Geomagnetic storm","Sun","Orbit of the Earth"],
  "channel_stats": true
 }
