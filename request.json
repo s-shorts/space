@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-29-1441-alien-worlds",
+  "id": "2026-11-29-1841-trending-catchup",
   "region": "IN",
   "compare_region": "US",
-  "youtube_queries": ["where did mars water go", "mars water shorts", "mangal grah ka pani", "lava planet", "lava planet shorts", "titan methane lakes", "life on titan shorts", "rogue planet shorts", "eyeball planet", "planet where it rains glass", "mars ocean shorts", "planet made of lava"],
+  "youtube_queries": ["nullarbor caves", "hidden caves under australia shorts", "mysterious trenches australia", "solar sail light speed", "message through wall gravity", "solar storm india aurora 2026", "aurora in india shorts", "geminid meteor shower 2026", "uluka varsha 2026", "first stars galaxy webb shorts", "sinkhole mystery shorts", "caves on mars shorts"],
   "shorts_only": true,
-  "suggest": ["where did mars water go", "mars water", "lava planet", "titan moon", "rogue planet", "eyeball planet", "mangal grah"],
-  "reddit_queries": ["mars water loss", "lava planet webb", "titan methane", "rogue planet"],
+  "suggest": ["nullarbor", "hidden caves", "solar storm 2026", "aurora in india", "geminid meteor shower", "solar sail"],
+  "reddit_queries": ["nullarbor caves", "solar storm aurora", "geminids 2026"],
   "trends_geo": ["IN", "US", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Water on Mars", "Ocean planet", "Titan (moon)", "Rogue planet", "55 Cancri e", "TOI-561 b", "HD 189733 b", "Tidal locking", "MAVEN"],
+  "wiki_articles": ["Nullarbor Plain", "Solar sail", "Geminids", "Aurora", "Sinkhole", "Population III star", "Lava tube"],
   "channel_stats": true
 }
