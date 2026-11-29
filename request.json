@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-29-0241-trending",
+  "id": "2026-11-29-0641-spacemystery",
   "region": "IN",
   "compare_region": "US",
-  "youtube_queries": ["spacex million satellites", "spacex 1 million satellites shorts", "satellites outnumber stars", "starlink night sky shorts", "ann hodges meteorite", "woman hit by meteorite shorts", "artemis 3 astronauts", "artemis 3 shorts", "delhi meteor sky", "meteor delhi ncr shorts", "starmind spacex", "satellites in the sky shorts"],
+  "youtube_queries": ["saturn hexagon", "saturn hexagon shorts", "bootes void", "bootes void shorts", "is the universe infinite", "is the universe infinite shorts", "tabby's star", "tabby's star alien megastructure shorts", "what is outside the universe", "great attractor shorts", "space mystery shorts", "why is there a hexagon on saturn"],
   "shorts_only": true,
-  "suggest": ["spacex million satellites", "satellites outnumber stars", "starmind", "ann hodges", "artemis 3", "will satellites ruin the night sky", "starlink satellites in sky"],
-  "reddit_queries": ["spacex million satellites", "starmind fcc", "ann hodges meteorite", "artemis III"],
+  "suggest": ["saturn hexagon", "why is saturn", "bootes void", "is the universe infinite", "tabby's star", "what is outside the universe", "shani grah"],
+  "reddit_queries": ["saturn hexagon", "bootes void", "universe infinite", "tabby's star"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Starlink", "SpaceX", "Satellite constellation", "Ann Elizabeth Fowler Hodges", "Artemis III", "Light pollution", "Kessler syndrome"],
+  "wiki_articles": ["Saturn's hexagon", "Boötes Void", "Shape of the universe", "Tabby's Star", "Saturn", "Observable universe"],
   "channel_stats": true
 }
