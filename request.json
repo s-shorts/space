@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-29-0641-spacemystery",
+  "id": "2026-11-29-1041-trending",
   "region": "IN",
   "compare_region": "US",
-  "youtube_queries": ["saturn hexagon", "saturn hexagon shorts", "bootes void", "bootes void shorts", "is the universe infinite", "is the universe infinite shorts", "tabby's star", "tabby's star alien megastructure shorts", "what is outside the universe", "great attractor shorts", "space mystery shorts", "why is there a hexagon on saturn"],
+  "youtube_queries": ["europa clipper earth flyby", "europa clipper shorts", "only person hit by a meteorite", "ann hodges meteorite shorts", "red sea brine pool", "brine pool of death shorts", "atom sized black hole", "primordial black hole shorts", "james webb first stars galaxy", "first stars in the universe shorts", "new comet discovered 2026", "meteorite hit house shorts"],
   "shorts_only": true,
-  "suggest": ["saturn hexagon", "why is saturn", "bootes void", "is the universe infinite", "tabby's star", "what is outside the universe", "shani grah"],
-  "reddit_queries": ["saturn hexagon", "bootes void", "universe infinite", "tabby's star"],
+  "suggest": ["europa clipper", "ann hodges", "brine pool", "primordial black hole", "first stars", "meteorite hit"],
+  "reddit_queries": ["europa clipper flyby", "ann hodges meteorite", "brine pool", "primordial black hole"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Saturn's hexagon", "Boötes Void", "Shape of the universe", "Tabby's Star", "Saturn", "Observable universe"],
+  "wiki_articles": ["Europa Clipper", "Ann Hodges", "Hodges meteorite", "Brine pool", "Primordial black hole", "Population III star", "Gravity assist"],
   "channel_stats": true
 }
