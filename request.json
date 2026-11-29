@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-29-1041-trending",
+  "id": "2026-11-29-1441-alien-worlds",
   "region": "IN",
   "compare_region": "US",
-  "youtube_queries": ["europa clipper earth flyby", "europa clipper shorts", "only person hit by a meteorite", "ann hodges meteorite shorts", "red sea brine pool", "brine pool of death shorts", "atom sized black hole", "primordial black hole shorts", "james webb first stars galaxy", "first stars in the universe shorts", "new comet discovered 2026", "meteorite hit house shorts"],
+  "youtube_queries": ["where did mars water go", "mars water shorts", "mangal grah ka pani", "lava planet", "lava planet shorts", "titan methane lakes", "life on titan shorts", "rogue planet shorts", "eyeball planet", "planet where it rains glass", "mars ocean shorts", "planet made of lava"],
   "shorts_only": true,
-  "suggest": ["europa clipper", "ann hodges", "brine pool", "primordial black hole", "first stars", "meteorite hit"],
-  "reddit_queries": ["europa clipper flyby", "ann hodges meteorite", "brine pool", "primordial black hole"],
-  "trends_geo": ["US", "IN", "GB"],
+  "suggest": ["where did mars water go", "mars water", "lava planet", "titan moon", "rogue planet", "eyeball planet", "mangal grah"],
+  "reddit_queries": ["mars water loss", "lava planet webb", "titan methane", "rogue planet"],
+  "trends_geo": ["IN", "US", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Europa Clipper", "Ann Hodges", "Hodges meteorite", "Brine pool", "Primordial black hole", "Population III star", "Gravity assist"],
+  "wiki_articles": ["Water on Mars", "Ocean planet", "Titan (moon)", "Rogue planet", "55 Cancri e", "TOI-561 b", "HD 189733 b", "Tidal locking", "MAVEN"],
   "channel_stats": true
 }
