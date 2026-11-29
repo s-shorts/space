@@ -1,14 +1,27 @@
 {
-  "id": "2026-11-29-1841-trending-catchup",
+  "id": "2026-11-29-2241-scifi",
   "region": "IN",
   "compare_region": "US",
-  "youtube_queries": ["nullarbor caves", "hidden caves under australia shorts", "mysterious trenches australia", "solar sail light speed", "message through wall gravity", "solar storm india aurora 2026", "aurora in india shorts", "geminid meteor shower 2026", "uluka varsha 2026", "first stars galaxy webb shorts", "sinkhole mystery shorts", "caves on mars shorts"],
   "shorts_only": true,
-  "suggest": ["nullarbor", "hidden caves", "solar storm 2026", "aurora in india", "geminid meteor shower", "solar sail"],
-  "reddit_queries": ["nullarbor caves", "solar storm aurora", "geminids 2026"],
-  "trends_geo": ["IN", "US", "GB"],
+  "youtube_queries": [
+    "what if a black hole entered our solar system",
+    "what if earth had two suns",
+    "what if earth lost oxygen for 5 seconds",
+    "what if earth's core stopped",
+    "what if earth fell into the sun",
+    "what if a carrington event happened today",
+    "black hole solar system shorts",
+    "agar oxygen 5 second ke liye gayab ho jaye",
+    "agar earth ka core thanda ho jaye",
+    "two suns shorts",
+    "earth core cooling shorts",
+    "solar storm india shorts"
+  ],
+  "suggest": ["what if a black hole", "what if earth had", "what if earth lost oxygen", "what if earth's core", "what if earth fell", "agar black hole", "agar dharti", "what if a solar storm"],
+  "reddit_queries": ["what if black hole solar system", "earth core cooling", "lost oxygen 5 seconds", "two suns earth"],
+  "trends_geo": ["IN","US","GB"],
   "wiki_top": true,
   "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Nullarbor Plain", "Solar sail", "Geminids", "Aurora", "Sinkhole", "Population III star", "Lava tube"],
+  "wiki_articles": ["Primordial black hole","Circumbinary planet","Earth's inner core","Carrington Event","Geomagnetic storm","Oxygen","Kepler-16b","Inner core super-rotation"],
   "channel_stats": true
 }
