@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-30-2241-whatif",
+  "id": "2026-12-01-0241-trending",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["what if earth had two moons", "earth two moons shorts", "what if yellowstone erupted", "yellowstone eruption shorts", "what if earth fell into the sun", "earth falling into the sun shorts", "what if earth's core stopped spinning", "what if a solar storm hit earth today", "what if you fell into jupiter", "mini moon earth shorts", "what if the moon was closer", "what if shorts space"],
-  "suggest": ["what if earth had two moons", "what if yellowstone", "what if earth fell into", "what if earth's core", "what if a solar storm", "what if the moon was", "what if earth"],
-  "reddit_queries": ["what if earth had two moons", "yellowstone eruption", "mini moon", "solar storm"],
-  "trends_geo": ["US","IN","GB"],
+  "youtube_queries": ["floating ship", "floating ship mirage shorts", "ship floating in the sky", "fata morgana mirage", "ajman floating ship", "pristine galaxy james webb", "first stars james webb shorts", "population iii stars", "sinking cities africa", "cities sinking shorts", "little red dot black hole webb", "superior mirage"],
+  "suggest": ["floating ship", "ship floating in the sky", "fata morgana", "why do ships look like they are floating", "first stars in the universe", "sinking cities"],
+  "reddit_queries": ["floating ship mirage", "fata morgana", "pristine galaxy webb", "sinking cities"],
+  "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
-  "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Claimed moons of Earth", "Yellowstone Caldera", "Supervolcano", "Earth's inner core", "Carrington Event", "Moon", "2026 QQ8", "Jupiter"],
+  "wiki_top_langs": ["en", "hi"],
+  "wiki_articles": ["Fata Morgana (mirage)", "Mirage", "Looming and similar refraction phenomena", "Stellar population", "Land subsidence", "Ajman"],
   "channel_stats": true
 }
