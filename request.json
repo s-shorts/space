@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-30-1041-trending",
-  "region": "IN",
-  "compare_region": "US",
+  "id": "2026-11-30-1441-aitech1",
+  "region": "US",
+  "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["star disappeared without exploding", "failed supernova black hole shorts", "star turned into black hole without supernova", "venus morning star", "subah ka tara shorts", "shubhanshu shukla water space", "water in space shorts", "andromeda stellar merger", "two stars merging shorts", "gaganyaan launch date", "gaganyaan shorts", "vanishing star shorts"],
-  "suggest": ["star disappeared", "failed supernova", "subah ka tara", "venus morning", "shubhanshu shukla", "gaganyaan", "star merger", "water in space"],
-  "reddit_queries": ["failed supernova", "star vanished black hole", "venus morning star", "gaganyaan"],
-  "trends_geo": ["IN","US","GB"],
+  "youtube_queries": ["data centers in space", "data centers in space shorts", "can data centers work in space", "ai data center in space", "how does starlink work", "how does starlink work shorts", "starlink direct to cell", "starlink phone satellite", "how many starlink satellites", "starlink india", "ai finds planets", "google suncatcher"],
+  "suggest": ["data centers in space", "ai data center in space", "how does starlink", "starlink direct to cell", "space data center", "google suncatcher", "starlink india"],
+  "reddit_queries": ["data centers in space", "space data center cooling", "starlink direct to cell", "starmind"],
+  "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
-  "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Failed supernova", "N6946-BH1", "Venus", "Shubhanshu Shukla", "Gaganyaan", "Stellar collision", "Andromeda Galaxy", "Black hole"],
+  "wiki_top_langs": ["en", "hi"],
+  "wiki_articles": ["Space-based data center", "Starlink", "Starcloud", "Starshield", "Kessler syndrome", "Satellite internet constellation", "Starlink in India"],
   "channel_stats": true
 }
