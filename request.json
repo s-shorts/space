@@ -1,14 +1,14 @@
 {
-  "id": "2026-11-30-0241-trending",
+  "id": "2026-11-30-0641-spacemystery",
   "region": "IN",
   "compare_region": "US",
   "shorts_only": true,
-  "youtube_queries": ["water in space", "shubhanshu shukla space video", "black hole inside a star", "tiny black hole eating stars", "longest solar eclipse 2027", "surya grahan 2027", "gaganyaan launch", "star swallowed another star", "where did earth's carbon come from", "water droplets in space shorts", "black hole inside the sun", "2027 solar eclipse shorts"],
-  "suggest": ["water in space", "shubhanshu shukla", "black hole inside", "solar eclipse 2027", "surya grahan 2027", "gaganyaan", "primordial black hole"],
-  "reddit_queries": ["primordial black hole star", "Shubhanshu Shukla", "2027 eclipse", "Gaganyaan"],
-  "trends_geo": ["IN","US","GB"],
+  "youtube_queries": ["saturn hexagon", "saturn hexagon shorts", "saturn south pole decagon", "why is uranus tilted", "great red spot shrinking", "jupiter great red spot shorts", "fast radio burst shorts", "odd radio circles", "shani grah hexagon", "monster black holes early universe", "why is space dark shorts", "first stars universe mystery"],
+  "suggest": ["saturn hexagon", "why is uranus", "great red spot", "fast radio burst", "shani grah", "odd radio circles", "why is space"],
+  "reddit_queries": ["saturn hexagon", "great red spot", "fast radio burst", "uranus tilt"],
+  "trends_geo": ["IN", "US", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["hi"],
-  "wiki_articles": ["Primordial black hole", "Shubhanshu Shukla", "Solar eclipse of August 2, 2027", "Gaganyaan", "Water in space", "Andromeda Galaxy", "Hawking star"],
+  "wiki_articles": ["Saturn's hexagon", "Great Red Spot", "Uranus", "Fast radio burst", "Odd radio circle", "Olbers's paradox", "Saturn"],
   "channel_stats": true
 }
