@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-01-1441-aitech2",
+  "id": "2026-12-01-1841-earthtrend",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["ai found exoplanets", "ai discovers new planets shorts", "10000 new planets found", "ai found planet nasa data", "how many starlink satellites are there", "starlink satellites shorts", "starlink direct to cell", "starlink india launch", "ai finds asteroids", "ai predicts solar storms", "how ai is used in space", "claude found a planet"],
-  "suggest": ["ai found", "ai discovers new planet", "how many starlink satellites", "starlink direct to cell", "ai in space", "ai exoplanet", "starlink india"],
-  "reddit_queries": ["AI exoplanet candidates", "starlink satellites", "AI astronomy discovery", "starlink direct to cell"],
+  "youtube_queries": ["lake at the bottom of the ocean", "underwater lake shorts", "brine pool", "red sea brine pools", "jacuzzi of despair", "nullarbor plain caves", "earth plate tectonics start", "earth core leaking", "deep sea creature discovery shorts", "lake under the sea mystery", "samudra ke andar jheel", "brine pool death shorts"],
+  "suggest": ["lake at the bottom of the ocean", "underwater lake", "brine pool", "red sea", "jacuzzi of despair", "nullarbor", "earth core"],
+  "reddit_queries": ["brine pool", "underwater lake", "Red Sea brine", "Nullarbor caves"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Exoplanet", "Transiting Exoplanet Survey Satellite", "Starlink", "Methods of detecting exoplanets", "Artificial intelligence", "Vera C. Rubin Observatory", "Satellite internet constellation", "Kepler space telescope"],
+  "wiki_articles": ["Brine pool", "Red Sea", "Nullarbor Plain", "Plate tectonics", "Earth's inner core", "Gulf of Aqaba", "Cold seep"],
   "channel_stats": true
 }
