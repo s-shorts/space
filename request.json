@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-01-2241-whatif",
+  "id": "2026-12-02-0241-trending",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["what if earth fell into the sun", "earth falls into the sun shorts", "what if earth's core stopped spinning", "earth core stopped spinning shorts", "what if yellowstone erupted", "yellowstone eruption shorts", "what if a solar storm hit earth today", "carrington event shorts", "what if you fell into jupiter", "what if earth lost its atmosphere", "what if earth had two suns", "what if earth was closer to the sun"],
-  "suggest": ["what if earth", "what if the sun", "what if yellowstone", "what if earth's core", "what if a solar storm", "what if jupiter"],
-  "reddit_queries": ["what if earth core stopped", "yellowstone eruption", "solar storm carrington"],
-  "trends_geo": ["US", "IN", "GB"],
+  "youtube_queries": ["europa clipper earth flyby","nasa spacecraft flyby earth tomorrow shorts","planet parade december 2026","six planets night sky shorts","antarctic ozone hole 2026","venus scars mystery shorts","mars north pole ice clean","1181 supernova remnant shorts","giant eye over brazil milky way","tiny black hole early universe shorts","europa clipper shorts","planet parade kab dikhega"],
+  "suggest": ["europa clipper","planet parade","ozone hole","venus mystery","nasa flyby earth","spacecraft earth flyby"],
+  "reddit_queries": ["europa clipper earth flyby","planet parade december","ozone hole 2026"],
+  "trends_geo": ["US","IN","GB"],
   "wiki_top": true,
-  "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Earth's inner core", "Yellowstone Caldera", "Carrington Event", "Sun", "Jupiter", "Atmosphere of Earth", "Geminids", "Solar maximum"],
+  "wiki_top_langs": ["en","hi"],
+  "wiki_articles": ["Europa Clipper","Gravity assist","Ozone depletion","Venus","Planetary alignment","Tycho's Supernova","Europa (moon)","Mars"],
   "channel_stats": true
 }
