@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-01-0641-spacemystery",
+  "id": "2026-12-01-1041-trending",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["invisible object in space", "invisible object in space shorts", "mass gap neutron star black hole", "heaviest neutron star", "primordial black hole", "primordial black hole shorts", "tiny black hole dark matter", "comet encke", "what is inside a black hole shorts", "why is space dark shorts", "neutron star shorts", "space mystery shorts"],
   "shorts_only": true,
-  "suggest": ["invisible object in space", "neutron star", "primordial black hole", "mass gap", "space mystery", "heaviest neutron star"],
-  "reddit_queries": ["neutron star mass gap", "primordial black hole microlensing", "invisible object red giant"],
+  "youtube_queries": ["star survived supernova", "zombie star supernova shorts", "flash light brazil cctv", "brazil mysterious light streak shorts", "mars north pole ice", "earth core leaking helium", "earth core leaking shorts", "ancient skulls human evolution", "deep sea worm dragon ball", "supernova shorts", "white dwarf explosion", "mars ice cap shorts"],
+  "suggest": ["star survived", "zombie star", "flash in brazil", "earth's core leaking", "mars north pole", "supernova", "white dwarf"],
+  "reddit_queries": ["survived supernova", "brazil light streak", "earth core helium", "mars polar ice"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Neutron star", "Primordial black hole", "Mass gap", "Black hole", "Encke's Comet", "Tolman–Oppenheimer–Volkoff limit", "Gravitational microlensing"],
+  "wiki_articles": ["Type Iax supernova", "Supernova", "White dwarf", "Zombie star", "Martian polar ice caps", "Earth's inner core", "Helium-3", "Ponta Grossa", "Ball lightning", "Chandrasekhar limit"],
   "channel_stats": true
 }
