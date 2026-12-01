@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-01-0241-trending",
+  "id": "2026-12-01-0641-spacemystery",
   "region": "US",
   "compare_region": "IN",
+  "youtube_queries": ["invisible object in space", "invisible object in space shorts", "mass gap neutron star black hole", "heaviest neutron star", "primordial black hole", "primordial black hole shorts", "tiny black hole dark matter", "comet encke", "what is inside a black hole shorts", "why is space dark shorts", "neutron star shorts", "space mystery shorts"],
   "shorts_only": true,
-  "youtube_queries": ["floating ship", "floating ship mirage shorts", "ship floating in the sky", "fata morgana mirage", "ajman floating ship", "pristine galaxy james webb", "first stars james webb shorts", "population iii stars", "sinking cities africa", "cities sinking shorts", "little red dot black hole webb", "superior mirage"],
-  "suggest": ["floating ship", "ship floating in the sky", "fata morgana", "why do ships look like they are floating", "first stars in the universe", "sinking cities"],
-  "reddit_queries": ["floating ship mirage", "fata morgana", "pristine galaxy webb", "sinking cities"],
+  "suggest": ["invisible object in space", "neutron star", "primordial black hole", "mass gap", "space mystery", "heaviest neutron star"],
+  "reddit_queries": ["neutron star mass gap", "primordial black hole microlensing", "invisible object red giant"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Fata Morgana (mirage)", "Mirage", "Looming and similar refraction phenomena", "Stellar population", "Land subsidence", "Ajman"],
+  "wiki_articles": ["Neutron star", "Primordial black hole", "Mass gap", "Black hole", "Encke's Comet", "Tolman–Oppenheimer–Volkoff limit", "Gravitational microlensing"],
   "channel_stats": true
 }
