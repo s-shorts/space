@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-01-1041-trending",
+  "id": "2026-12-01-1441-aitech2",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["star survived supernova", "zombie star supernova shorts", "flash light brazil cctv", "brazil mysterious light streak shorts", "mars north pole ice", "earth core leaking helium", "earth core leaking shorts", "ancient skulls human evolution", "deep sea worm dragon ball", "supernova shorts", "white dwarf explosion", "mars ice cap shorts"],
-  "suggest": ["star survived", "zombie star", "flash in brazil", "earth's core leaking", "mars north pole", "supernova", "white dwarf"],
-  "reddit_queries": ["survived supernova", "brazil light streak", "earth core helium", "mars polar ice"],
+  "youtube_queries": ["ai found exoplanets", "ai discovers new planets shorts", "10000 new planets found", "ai found planet nasa data", "how many starlink satellites are there", "starlink satellites shorts", "starlink direct to cell", "starlink india launch", "ai finds asteroids", "ai predicts solar storms", "how ai is used in space", "claude found a planet"],
+  "suggest": ["ai found", "ai discovers new planet", "how many starlink satellites", "starlink direct to cell", "ai in space", "ai exoplanet", "starlink india"],
+  "reddit_queries": ["AI exoplanet candidates", "starlink satellites", "AI astronomy discovery", "starlink direct to cell"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Type Iax supernova", "Supernova", "White dwarf", "Zombie star", "Martian polar ice caps", "Earth's inner core", "Helium-3", "Ponta Grossa", "Ball lightning", "Chandrasekhar limit"],
+  "wiki_articles": ["Exoplanet", "Transiting Exoplanet Survey Satellite", "Starlink", "Methods of detecting exoplanets", "Artificial intelligence", "Vera C. Rubin Observatory", "Satellite internet constellation", "Kepler space telescope"],
   "channel_stats": true
 }
