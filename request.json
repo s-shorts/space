@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-01-1841-earthtrend",
+  "id": "2026-12-01-2241-whatif",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["lake at the bottom of the ocean", "underwater lake shorts", "brine pool", "red sea brine pools", "jacuzzi of despair", "nullarbor plain caves", "earth plate tectonics start", "earth core leaking", "deep sea creature discovery shorts", "lake under the sea mystery", "samudra ke andar jheel", "brine pool death shorts"],
-  "suggest": ["lake at the bottom of the ocean", "underwater lake", "brine pool", "red sea", "jacuzzi of despair", "nullarbor", "earth core"],
-  "reddit_queries": ["brine pool", "underwater lake", "Red Sea brine", "Nullarbor caves"],
+  "youtube_queries": ["what if earth fell into the sun", "earth falls into the sun shorts", "what if earth's core stopped spinning", "earth core stopped spinning shorts", "what if yellowstone erupted", "yellowstone eruption shorts", "what if a solar storm hit earth today", "carrington event shorts", "what if you fell into jupiter", "what if earth lost its atmosphere", "what if earth had two suns", "what if earth was closer to the sun"],
+  "suggest": ["what if earth", "what if the sun", "what if yellowstone", "what if earth's core", "what if a solar storm", "what if jupiter"],
+  "reddit_queries": ["what if earth core stopped", "yellowstone eruption", "solar storm carrington"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Brine pool", "Red Sea", "Nullarbor Plain", "Plate tectonics", "Earth's inner core", "Gulf of Aqaba", "Cold seep"],
+  "wiki_articles": ["Earth's inner core", "Yellowstone Caldera", "Carrington Event", "Sun", "Jupiter", "Atmosphere of Earth", "Geminids", "Solar maximum"],
   "channel_stats": true
 }
