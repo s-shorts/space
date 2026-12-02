@@ -77,3 +77,7 @@ Since 2 November 2026 Google no longer locks uploads from unaudited projects as 
 ## Check it works
 
 In the dashboard, add a video and press **Post now**, or wait for its time. The top of the dashboard shows whether the last check went fine. Full logs are in the repo's Actions tab.
+
+
+## Translated YouTube titles (optional)
+`enqueue.py --localizations FILE.json` stores translated titles and descriptions with the video, for example `{"hi": {"title": "...", "description": "..."}, "es": {...}}` (codes: hi, es, pt, fil, fr, de, id, ar, ja, ko and more). The poster sends them to YouTube with the upload, so viewers see the title in their own language, and sets the default language to English if none is given. If YouTube ever refuses the translations, the video is still posted without them.

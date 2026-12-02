@@ -57,6 +57,30 @@ def next_slot(media, after=None):
     raise SystemExit("No free slot in the next 60 days.")
 
 
+LOCALE_OK = {"hi", "es", "pt", "pt-BR", "fil", "fr", "de", "id", "ar", "ja", "ko", "tr", "ru", "it", "vi",
+             "th", "bn", "ta", "te", "mr", "ur", "pl", "nl", "es-419", "zh-CN"}
+
+
+def load_localizations(path):
+    """Translated titles/descriptions for YouTube; invalid entries are dropped with a warning."""
+    if not path:
+        return {}
+    try:
+        raw = json.loads(Path(path).read_text())
+    except Exception as exc:
+        print(f"warning: localizations file unreadable ({exc}); posting without translations")
+        return {}
+    out = {}
+    for lang, loc in (raw or {}).items():
+        title = (loc or {}).get("title", "").strip()
+        desc = (loc or {}).get("description", "").strip()
+        if lang not in LOCALE_OK or not title or len(title) > 100 or len(desc) > 4900:
+            print(f"warning: skipping localization '{lang}' (unsupported code, empty or too long)")
+            continue
+        out[lang] = {"title": title, "description": desc}
+    return out
+
+
 def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:40] or "video"
 
@@ -80,6 +104,9 @@ def main():
     ap.add_argument("--no-cover", action="store_true", help="don't make a cover image")
     ap.add_argument("--ai-disclosure", action="store_true",
                     help="tell YouTube the video has realistic AI-made content")
+    ap.add_argument("--localizations", default="",
+                    help="JSON file with translated YouTube titles/descriptions, e.g. "
+                         '{"hi": {"title": "...", "description": "..."}, "es": {...}}')
     args = ap.parse_args()
 
     media = Path(args.media_dir).resolve()
@@ -90,6 +117,7 @@ def main():
         sys.exit(f"{video.name} is over 95 MB; re-encode it smaller.")
     if len(args.title) > 100:
         sys.exit("YouTube titles are limited to 100 characters.")
+    localizations = load_localizations(args.localizations)
     known = [a["id"] for a in ACCOUNTS]
     platforms = [p.strip() for p in args.targets.split(",") if p.strip()] or known
     if not set(platforms) <= set(known):
@@ -132,7 +160,8 @@ def main():
         "instagram_caption": args.caption or args.description,
         "targets": platforms,
         **({"cover": cover} if cover else {}),
-        "youtube": {"ai_disclosure": bool(args.ai_disclosure)},
+        "youtube": {"ai_disclosure": bool(args.ai_disclosure),
+                    **({"localizations": localizations} if localizations else {})},
         **({"link_to": args.link_to} if args.link_to else {}),
         "results": {},
         "attempts": {},

@@ -131,6 +131,14 @@ def post_youtube(item, video, acc):
     if yt.get("default_language"):  # e.g. "hi" for the Hindi Owl Files / Raat Files Shorts
         body["snippet"]["defaultLanguage"] = yt["default_language"]
         body["snippet"]["defaultAudioLanguage"] = yt["default_language"]
+    locs = {k: v for k, v in (yt.get("localizations") or {}).items()
+            if isinstance(v, dict) and v.get("title")}
+    if locs:  # translated titles/descriptions; YouTube needs a default language to accept them
+        body["snippet"].setdefault("defaultLanguage", "en")
+        body["snippet"].setdefault("defaultAudioLanguage", body["snippet"]["defaultLanguage"])
+        body["localizations"] = {k: {"title": v["title"][:100],
+                                     "description": v.get("description", "")[:5000]}
+                                 for k, v in locs.items()}
     if DRY_RUN:
         log(f"  DRY RUN {acc['name']} ({privacy}): {body['snippet']['title']}")
         return {"id": "dry-run", "url": "https://youtube.com/shorts/dry-run", "privacy": privacy}
@@ -138,13 +146,22 @@ def post_youtube(item, video, acc):
     import requests
     token = youtube_token(requests, acc)
     notify = "true" if yt.get("notify_subscribers", True) else "false"
-    start = requests.post(
-        "https://www.googleapis.com/upload/youtube/v3/videos",
-        params={"uploadType": "resumable", "part": "snippet,status", "notifySubscribers": notify},
-        headers={"Authorization": f"Bearer {token}",
-                 "X-Upload-Content-Type": "video/mp4",
-                 "X-Upload-Content-Length": str(video.stat().st_size)},
-        json=body, timeout=60)
+    def start_upload(payload):
+        parts = "snippet,status" + (",localizations" if "localizations" in payload else "")
+        return requests.post(
+            "https://www.googleapis.com/upload/youtube/v3/videos",
+            params={"uploadType": "resumable", "part": parts, "notifySubscribers": notify},
+            headers={"Authorization": f"Bearer {token}",
+                     "X-Upload-Content-Type": "video/mp4",
+                     "X-Upload-Content-Length": str(video.stat().st_size)},
+            json=payload, timeout=60)
+
+    start = start_upload(body)
+    if start.status_code != 200 and "localizations" in body:
+        # never lose a video over translations: retry once without them
+        log(f"  YouTube refused the translations ({start.status_code}); posting without them")
+        body.pop("localizations")
+        start = start_upload(body)
     if start.status_code != 200:
         raise PostError(f"YouTube refused the upload ({start.status_code}): {start.text[:300]}")
     with open(video, "rb") as fh:
