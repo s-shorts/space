@@ -5,7 +5,8 @@
       "platform": "youtube",
       "name": "My YouTube channel",
       "key": "MAIN",
-      "mode": "public"
+      "mode": "public",
+      "replies": true
     },
     {
       "id": "ig-main",

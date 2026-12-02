@@ -1,0 +1,35 @@
+name: Reply to comments
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # every hour
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test only: show the replies but do not post them"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: replies
+  cancel-in-progress: false
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reply
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          SECRETS_JSON: ${{ toJSON(secrets) }}
+        run: |
+          pip install --quiet requests
+          python3 poster/reply.py
