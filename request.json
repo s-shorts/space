@@ -1,14 +1,47 @@
 {
-  "id": "2026-12-02-1841-trending",
+  "id": "2026-12-02-2200-viral-pattern-study",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["gaia milky way map", "gaia dr4 shorts", "billions of stars milky way map", "gaia telescope shorts", "europa clipper earth flyby", "europa clipper flyby shorts", "klyuchevskoy volcano nasa", "abell 35 nebula", "northern lights tonight", "sky trumpets sounds", "milky way 3d map shorts"],
-  "suggest": ["gaia dr4", "gaia telescope", "milky way map", "europa clipper", "sky sounds", "volcano above clouds"],
-  "reddit_queries": ["gaia dr4", "europa clipper flyby", "milky way map gaia"],
-  "trends_geo": ["US","IN","GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Gaia (spacecraft)","Milky Way","Europa Clipper","Klyuchevskaya Sopka","Abell 35","Hipparcos","Gaia Data Release 4"],
-  "channel_stats": true
+  "youtube_queries": [
+    "space facts shorts",
+    "universe mystery shorts",
+    "black hole shorts",
+    "what if earth shorts",
+    "nasa just found shorts",
+    "deep ocean mystery shorts",
+    "ancient earth mystery shorts",
+    "is it real space shorts",
+    "planet discovered shorts",
+    "earth facts you didnt know shorts",
+    "strange signal from space shorts",
+    "how big is the universe shorts"
+  ],
+  "suggest": [
+    "space mystery",
+    "universe facts",
+    "what if earth",
+    "nasa discovered",
+    "black hole",
+    "earth mystery"
+  ],
+  "reddit_queries": [
+    "viral space video",
+    "space short explained",
+    "science mystery",
+    "what if earth"
+  ],
+  "trends_geo": [
+    "US",
+    "IN",
+    "GB"
+  ],
+  "wiki_top": false,
+  "channel_stats": true,
+  "channels": [
+    "@SpaceNexus-x4k",
+    "@NASA",
+    "@ScienceChannel"
+  ],
+  "channel_detail_limit": 25
 }
