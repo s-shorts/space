@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-02-1441-aitech3",
+  "id": "2026-12-02-1841-trending",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["starlink satellites falling", "starlink satellites deorbit shorts", "how many starlink satellites", "how does starlink work shorts", "starlink direct to cell phone", "starlink india launch", "ai predict solar storm", "ai in space shorts", "google blue origin space data center", "satellites collide kessler ai", "starlink v3 starship shorts"],
-  "suggest": ["starlink satellites", "starlink is it", "ai in space", "satellites falling", "starlink india", "how does starlink"],
-  "reddit_queries": ["starlink satellites deorbit", "ai space exploration", "starlink india"],
+  "youtube_queries": ["gaia milky way map", "gaia dr4 shorts", "billions of stars milky way map", "gaia telescope shorts", "europa clipper earth flyby", "europa clipper flyby shorts", "klyuchevskoy volcano nasa", "abell 35 nebula", "northern lights tonight", "sky trumpets sounds", "milky way 3d map shorts"],
+  "suggest": ["gaia dr4", "gaia telescope", "milky way map", "europa clipper", "sky sounds", "volcano above clouds"],
+  "reddit_queries": ["gaia dr4", "europa clipper flyby", "milky way map gaia"],
   "trends_geo": ["US","IN","GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Starlink","Kessler syndrome","Space-based data center","Starship (spacecraft)","Satellite internet constellation","Space debris"],
+  "wiki_articles": ["Gaia (spacecraft)","Milky Way","Europa Clipper","Klyuchevskaya Sopka","Abell 35","Hipparcos","Gaia Data Release 4"],
   "channel_stats": true
 }
