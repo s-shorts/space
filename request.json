@@ -1,47 +1,52 @@
 {
-  "id": "2026-12-02-2200-viral-pattern-study",
-  "region": "US",
-  "compare_region": "IN",
-  "shorts_only": true,
-  "youtube_queries": [
-    "space facts shorts",
-    "universe mystery shorts",
-    "black hole shorts",
-    "what if earth shorts",
-    "nasa just found shorts",
-    "deep ocean mystery shorts",
-    "ancient earth mystery shorts",
-    "is it real space shorts",
-    "planet discovered shorts",
-    "earth facts you didnt know shorts",
-    "strange signal from space shorts",
-    "how big is the universe shorts"
-  ],
-  "suggest": [
-    "space mystery",
-    "universe facts",
-    "what if earth",
-    "nasa discovered",
-    "black hole",
-    "earth mystery"
-  ],
-  "reddit_queries": [
-    "viral space video",
-    "space short explained",
-    "science mystery",
-    "what if earth"
-  ],
-  "trends_geo": [
-    "US",
-    "IN",
-    "GB"
-  ],
-  "wiki_top": false,
-  "channel_stats": true,
-  "channels": [
-    "@SpaceNexus-x4k",
-    "@NASA",
-    "@ScienceChannel"
-  ],
-  "channel_detail_limit": 25
+ "id": "2026-12-02-2242-whatif-fall",
+ "region": "US",
+ "compare_region": "IN",
+ "shorts_only": true,
+ "youtube_queries": [
+  "what if earth fell into the sun",
+  "earth falls into the sun shorts",
+  "what if the sun disappeared",
+  "what if the sun vanished for 8 minutes",
+  "what if earth stopped orbiting the sun",
+  "what if earth lost its atmosphere",
+  "what if earth was closer to the sun",
+  "what if mars replaced the moon",
+  "what if saturn replaced the moon",
+  "what if a neutron star passed earth",
+  "what if the sun went out shorts",
+  "what if earth core stopped spinning"
+ ],
+ "suggest": [
+  "what if earth fell into",
+  "what if the sun",
+  "what if earth stopped",
+  "what if earth was",
+  "what if the moon",
+  "what if a star"
+ ],
+ "reddit_queries": [
+  "what if earth fell into the sun",
+  "what if the sun disappeared",
+  "what if earth lost atmosphere"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Orbit of the Earth",
+  "Sun",
+  "Atmosphere of Earth",
+  "Neutron star",
+  "Free-fall time",
+  "Solar System"
+ ],
+ "channel_stats": true
 }
