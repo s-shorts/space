@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-02-1041-trending",
+  "id": "2026-12-02-1441-aitech3",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["scientists baffled new discovery", "nasa just announced", "scientists just discovered shorts", "geomagnetic storm aurora december 2026", "starship flight 16", "earth rotation shortest day", "webb telescope new discovery", "mystery sound ocean scientists", "sinkhole giant mystery", "viral video fact check space", "artemis ii moon", "antarctica discovery scientists"],
-  "suggest": ["scientists just discovered", "nasa just", "mysterious discovery", "is it real nasa", "strange sighting sky", "space news today"],
-  "reddit_queries": ["scientists baffled", "nasa announcement", "strange sky phenomenon"],
+  "youtube_queries": ["starlink satellites falling", "starlink satellites deorbit shorts", "how many starlink satellites", "how does starlink work shorts", "starlink direct to cell phone", "starlink india launch", "ai predict solar storm", "ai in space shorts", "google blue origin space data center", "satellites collide kessler ai", "starlink v3 starship shorts"],
+  "suggest": ["starlink satellites", "starlink is it", "ai in space", "satellites falling", "starlink india", "how does starlink"],
+  "reddit_queries": ["starlink satellites deorbit", "ai space exploration", "starlink india"],
   "trends_geo": ["US","IN","GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Aurora","Starship (spacecraft)","Artemis II","Geomagnetic storm","Comet 2P/Encke","Sinkhole","Antarctica"],
+  "wiki_articles": ["Starlink","Kessler syndrome","Space-based data center","Starship (spacecraft)","Satellite internet constellation","Space debris"],
   "channel_stats": true
 }
