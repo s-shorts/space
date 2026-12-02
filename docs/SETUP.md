@@ -77,17 +77,3 @@ Since 2 November 2026 Google no longer locks uploads from unaudited projects as 
 ## Check it works
 
 In the dashboard, add a video and press **Post now**, or wait for its time. The top of the dashboard shows whether the last check went fine. Full logs are in the repo's Actions tab.
-
-
-## Part C: Automatic comment replies (YouTube)
-
-The scheduler can answer comments by itself (`poster/reply.py`, every hour). It thanks friendly comments and answers plain questions with a short, varied reply. It never answers negative, sensitive, spam or link comments (those are left for you), never replies twice, only looks at comments 20 minutes to 48 hours old, and sends at most 4 replies per run. Switch it on or off, or change the limits, in `config.json` under `comment_replies`; a channel takes part when its entry in `accounts.json` has `"replies": true` (the Owl Files channel is off, its audience is Hindi).
-
-Replying needs one extra Google permission, `https://www.googleapis.com/auth/youtube.force-ssl`:
-
-1. Google Cloud → APIs & Services → OAuth consent screen → Data access / Scopes: add `https://www.googleapis.com/auth/youtube.force-ssl`.
-2. Open the OAuth 2.0 Playground (developers.google.com/oauthplayground), use your own OAuth credentials (gear icon), and in "Input your own scopes" paste `https://www.googleapis.com/auth/youtube.force-ssl` → Authorize with the **same channel** as before → Exchange authorization code for tokens → copy the **Refresh token**.
-3. GitHub repo → Settings → Secrets and variables → Actions → New repository secret named `YT_MAIN_COMMENTS_REFRESH_TOKEN` with that value. The upload key stays untouched.
-4. Test: Actions → "Reply to comments" → Run workflow (dry run is ticked by default; it prints the replies it would send). Untick dry run to post for real.
-
-Each reply costs 50 YouTube quota units (the daily quota is 10,000 and uploads have their own separate allowance), so the 4-per-hour cap stays far below the limit.

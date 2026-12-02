@@ -21,13 +21,5 @@
   "max_posts_per_run": 3,
   "skip_ids": [
     "20261122-1400-what-if-the-sun-became-a-black-hole"
-  ],
-  "comment_replies": {
-    "enabled": true,
-    "max_replies_per_run": 4,
-    "min_age_minutes": 20,
-    "max_age_hours": 48,
-    "reply_to_questions": true,
-    "reply_to_neutral": false
-  }
+  ]
 }
