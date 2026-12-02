@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-02-0241-trending",
+  "id": "2026-12-02-0641-spacemystery",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["europa clipper earth flyby","nasa spacecraft flyby earth tomorrow shorts","planet parade december 2026","six planets night sky shorts","antarctic ozone hole 2026","venus scars mystery shorts","mars north pole ice clean","1181 supernova remnant shorts","giant eye over brazil milky way","tiny black hole early universe shorts","europa clipper shorts","planet parade kab dikhega"],
-  "suggest": ["europa clipper","planet parade","ozone hole","venus mystery","nasa flyby earth","spacecraft earth flyby"],
-  "reddit_queries": ["europa clipper earth flyby","planet parade december","ozone hole 2026"],
+  "youtube_queries": ["flyby anomaly spacecraft", "spacecraft speed mystery earth flyby", "europa clipper earth flyby", "europa clipper earth flyby shorts", "oumuamua mystery", "oumuamua shorts", "million solar mass dark object", "pristine galaxy webb first stars", "unsolved mysteries of space shorts", "space mystery nobody can explain", "saturn hexagon mystery", "spacecraft gets free speed from earth"],
+  "suggest": ["flyby anomaly", "europa clipper", "oumuamua", "unsolved space mystery", "mystery of space", "spacecraft earth flyby"],
+  "reddit_queries": ["flyby anomaly", "europa clipper earth flyby", "unexplained space mystery"],
   "trends_geo": ["US","IN","GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Europa Clipper","Gravity assist","Ozone depletion","Venus","Planetary alignment","Tycho's Supernova","Europa (moon)","Mars"],
+  "wiki_articles": ["Flyby anomaly","Europa Clipper","ʻOumuamua","Gravity assist","Saturn's hexagon","Pioneer anomaly","Tabby's Star"],
   "channel_stats": true
 }
