@@ -26,7 +26,7 @@ import os
 import subprocess
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -115,6 +115,11 @@ def youtube_token(requests, acc):
 def post_youtube(item, video, acc):
     yt = {**CONFIG.get("youtube", {}), **item.get("youtube", {})}
     privacy = "public" if acc["mode"] == "public" else "private"
+    # Uploaded ahead of time: YouTube itself flips the video to public at the due time,
+    # so the exact minute no longer depends on GitHub's (often late) cron.
+    publish_at = None
+    if privacy == "public" and item.get("_due") and (item["_due"] - now()).total_seconds() > 120:
+        publish_at = item["_due"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     body = {
         "snippet": {
             "title": item["title"][:100],
@@ -128,6 +133,10 @@ def post_youtube(item, video, acc):
             "containsSyntheticMedia": bool(yt.get("ai_disclosure", False)),
         },
     }
+    if publish_at:
+        body["status"]["privacyStatus"] = "private"
+        body["status"]["publishAt"] = publish_at
+        log(f"  scheduled on YouTube for {publish_at}")
     if yt.get("default_language"):  # e.g. "hi" for the Hindi Owl Files / Raat Files Shorts
         body["snippet"]["defaultLanguage"] = yt["default_language"]
         body["snippet"]["defaultAudioLanguage"] = yt["default_language"]
@@ -172,7 +181,9 @@ def post_youtube(item, video, acc):
     data = up.json()
     got = data.get("status", {}).get("privacyStatus")
     result = {"id": data["id"], "url": f"https://youtube.com/shorts/{data['id']}", "privacy": got}
-    if privacy == "public" and got != "public":
+    if publish_at:
+        result["scheduled_for"] = publish_at
+    elif privacy == "public" and got != "public":
         result["warning"] = ("YouTube stored this as private. The Google Cloud project has "
                              "probably not passed the API audit yet.")
         log("  WARNING: " + result["warning"])
@@ -420,7 +431,9 @@ def main():
             retire(item)
             sync(f"clear {item['id']} (gave up on failed channels)")
             continue
-        if not todo or item["_due"] > now():
+        early = timedelta(minutes=CONFIG.get("early_upload_minutes", 0))
+        yt_only = bool(todo) and all(enabled[p]["platform"] == "youtube" for p in todo)
+        if not todo or item["_due"] > now() + (early if yt_only else timedelta(0)):
             continue
         if posted >= limit and any(item.get("attempts", {}).get(p, 0) == 0 for p in todo):
             log(f"{item['id']} is due too; it goes out on the next run.")
