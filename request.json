@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-03-1041-trending2",
+  "id": "2026-12-03-1441-whatif",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["moon lava tubes", "caves on the moon shorts", "lava tube moon base", "hidden tunnels under the moon", "parker solar probe fastest", "parker solar probe shorts", "dark energy strong force", "mars north pole ice", "1181 supernova survived star", "moon ke andar gufa", "chand par gufa", "moon cave discovery 2026"],
+  "youtube_queries": ["what if earth was tidally locked", "what if one side of earth always faced the sun", "what if earth lost its atmosphere", "earth lost its atmosphere shorts", "what if earth spun faster", "earth spinning faster shorts", "what if a rogue planet hit earth", "rogue planet earth shorts", "what if the sun disappeared", "what if earth's core cooled", "what if earth had no atmosphere", "tidally locked earth shorts"],
   "shorts_only": true,
-  "suggest": ["moon lava tubes", "caves on the moon", "tunnels under the moon", "parker solar probe", "chand par gufa", "moon base"],
-  "reddit_queries": ["moon lava tubes", "parker solar probe", "lunar caves"],
+  "suggest": ["what if earth", "what if the sun", "what if earth lost", "what if earth was", "agar prithvi", "what if a rogue"],
+  "reddit_queries": ["what if earth tidally locked", "earth lost atmosphere", "rogue planet earth"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Lunar lava tube", "Lava tube", "Moon", "Parker Solar Probe", "Gravity Recovery and Interior Laboratory", "Dark energy", "Vallis Schröteri", "Pa 30"],
+  "wiki_articles": ["Tidal locking", "Atmosphere of Earth", "Rogue planet", "Earth's rotation", "Atmospheric escape"],
   "channel_stats": true
 }
