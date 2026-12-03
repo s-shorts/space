@@ -1,51 +1,14 @@
 {
- "id": "2026-12-03-0241-trending",
- "region": "US",
- "compare_region": "IN",
- "shorts_only": true,
- "youtube_queries": [
-  "gaia dr4 black holes",
-  "europa clipper earth flyby",
-  "geminid meteor shower 2026 shorts",
-  "cold moon december 2026",
-  "comet december 2026",
-  "solar storm aurora december 2026",
-  "mysterious sky light december 2026",
-  "deep sea discovery shorts",
-  "asteroid close approach december 2026",
-  "new planet discovered webb december 2026",
-  "mysterious object space shorts",
-  "earth spinning faster shorts"
- ],
- "suggest": [
-  "space",
-  "mystery in space",
-  "nasa",
-  "why is the sky",
-  "earth"
- ],
- "reddit_queries": [
-  "space mystery",
-  "nasa discovery",
-  "astronomy news"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Geminids",
-  "Europa Clipper",
-  "Gaia (spacecraft)",
-  "Comet",
-  "Aurora",
-  "Asteroid"
- ],
- "channel_stats": true
+  "id": "2026-12-03-0641-spacemystery",
+  "region": "US",
+  "compare_region": "IN",
+  "youtube_queries": ["why is uranus tilted", "uranus sideways planet shorts", "uranus tilt mystery", "saturn hexagon", "saturn decagon south pole", "two monster black holes early universe", "earliest quasar pair webb", "black hole merger simple law", "uranus in hindi", "unsolved space mysteries shorts", "uranus opposition 2026"],
+  "shorts_only": true,
+  "suggest": ["why is uranus", "uranus tilt", "saturn hexagon", "black holes that shouldn't", "space mystery", "uranus kyu"],
+  "reddit_queries": ["uranus tilt", "saturn hexagon", "quasar pair webb"],
+  "trends_geo": ["US", "IN", "GB"],
+  "wiki_top": true,
+  "wiki_top_langs": ["en", "hi"],
+  "wiki_articles": ["Uranus", "Saturn's hexagon", "Quasar", "Axial tilt", "Saturn", "Supermassive black hole"],
+  "channel_stats": true
 }
