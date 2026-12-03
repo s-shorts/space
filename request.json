@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-03-1441-whatif",
+  "id": "2026-12-03-1741-trending1",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["what if earth was tidally locked", "what if one side of earth always faced the sun", "what if earth lost its atmosphere", "earth lost its atmosphere shorts", "what if earth spun faster", "earth spinning faster shorts", "what if a rogue planet hit earth", "rogue planet earth shorts", "what if the sun disappeared", "what if earth's core cooled", "what if earth had no atmosphere", "tidally locked earth shorts"],
   "shorts_only": true,
-  "suggest": ["what if earth", "what if the sun", "what if earth lost", "what if earth was", "agar prithvi", "what if a rogue"],
-  "reddit_queries": ["what if earth tidally locked", "earth lost atmosphere", "rogue planet earth"],
+  "youtube_queries": ["mini moon leaving earth", "earth second moon leaving shorts", "2026 qq8", "nasa nuclear spacecraft mars", "nuclear rocket mars shorts", "baba vanga december 12", "baba vanga december 2026 shorts", "cosmic eye milky way", "primordial black hole phoebe", "earth mini moon shorts", "sr-1 freedom nasa", "december 12 2026"],
+  "suggest": ["mini moon", "earth second moon", "nasa nuclear", "baba vanga december", "december 12 2026", "nuclear spacecraft"],
+  "reddit_queries": ["mini moon", "SR-1 Freedom", "Baba Vanga December"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Tidal locking", "Atmosphere of Earth", "Rogue planet", "Earth's rotation", "Atmospheric escape"],
+  "wiki_articles": ["2026 QQ8", "Claimed moons of Earth", "Space Reactor-1 Freedom", "Nuclear thermal rocket", "Baba Vanga", "Primordial black hole", "Temporary satellite"],
   "channel_stats": true
 }
