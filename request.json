@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-03-0641-spacemystery",
+  "id": "2026-12-03-1041-trending2",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["why is uranus tilted", "uranus sideways planet shorts", "uranus tilt mystery", "saturn hexagon", "saturn decagon south pole", "two monster black holes early universe", "earliest quasar pair webb", "black hole merger simple law", "uranus in hindi", "unsolved space mysteries shorts", "uranus opposition 2026"],
+  "youtube_queries": ["moon lava tubes", "caves on the moon shorts", "lava tube moon base", "hidden tunnels under the moon", "parker solar probe fastest", "parker solar probe shorts", "dark energy strong force", "mars north pole ice", "1181 supernova survived star", "moon ke andar gufa", "chand par gufa", "moon cave discovery 2026"],
   "shorts_only": true,
-  "suggest": ["why is uranus", "uranus tilt", "saturn hexagon", "black holes that shouldn't", "space mystery", "uranus kyu"],
-  "reddit_queries": ["uranus tilt", "saturn hexagon", "quasar pair webb"],
+  "suggest": ["moon lava tubes", "caves on the moon", "tunnels under the moon", "parker solar probe", "chand par gufa", "moon base"],
+  "reddit_queries": ["moon lava tubes", "parker solar probe", "lunar caves"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Uranus", "Saturn's hexagon", "Quasar", "Axial tilt", "Saturn", "Supermassive black hole"],
+  "wiki_articles": ["Lunar lava tube", "Lava tube", "Moon", "Parker Solar Probe", "Gravity Recovery and Interior Laboratory", "Dark energy", "Vallis Schröteri", "Pa 30"],
   "channel_stats": true
 }
