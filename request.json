@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-03-1741-trending1",
+  "id": "2026-12-03-2041-trending2",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["mini moon leaving earth", "earth second moon leaving shorts", "2026 qq8", "nasa nuclear spacecraft mars", "nuclear rocket mars shorts", "baba vanga december 12", "baba vanga december 2026 shorts", "cosmic eye milky way", "primordial black hole phoebe", "earth mini moon shorts", "sr-1 freedom nasa", "december 12 2026"],
-  "suggest": ["mini moon", "earth second moon", "nasa nuclear", "baba vanga december", "december 12 2026", "nuclear spacecraft"],
-  "reddit_queries": ["mini moon", "SR-1 Freedom", "Baba Vanga December"],
+  "youtube_queries": ["oregon meteor explosion", "meteor explosion shorts", "great lakes meteor", "fireball meteor december 2026", "dark energy strong force", "dark energy shorts", "venus morning star", "moon and venus tonight shorts", "russia military satellites", "cygnus iss docking", "europa clipper earth flyby", "meteor sonic boom"],
+  "suggest": ["meteor oregon", "meteor explosion", "fireball", "dark energy", "venus morning star", "moon and venus"],
+  "reddit_queries": ["meteor Oregon", "fireball Great Lakes", "dark energy strong force"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["2026 QQ8", "Claimed moons of Earth", "Space Reactor-1 Freedom", "Nuclear thermal rocket", "Baba Vanga", "Primordial black hole", "Temporary satellite"],
+  "wiki_articles": ["Meteoroid", "Bolide", "Dark energy", "Venus", "Europa Clipper", "Cygnus (spacecraft)", "Sonic boom"],
   "channel_stats": true
 }
