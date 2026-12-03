@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-03-2041-trending2",
+  "id": "2026-12-04-0241-space-mystery",
   "region": "US",
   "compare_region": "IN",
+  "youtube_queries": ["star blinked twice mystery", "stars blinking aliens shorts", "hd 89389", "mars glaciers volcano", "ice on mars shorts", "star swallowed its companion", "tycho supernova", "abell 35 nebula", "unexplained space signal shorts", "space mystery shorts", "space mystery hindi", "mysterious star dimming"],
   "shorts_only": true,
-  "youtube_queries": ["oregon meteor explosion", "meteor explosion shorts", "great lakes meteor", "fireball meteor december 2026", "dark energy strong force", "dark energy shorts", "venus morning star", "moon and venus tonight shorts", "russia military satellites", "cygnus iss docking", "europa clipper earth flyby", "meteor sonic boom"],
-  "suggest": ["meteor oregon", "meteor explosion", "fireball", "dark energy", "venus morning star", "moon and venus"],
-  "reddit_queries": ["meteor Oregon", "fireball Great Lakes", "dark energy strong force"],
+  "suggest": ["star blinking", "why do stars blink", "mars glaciers", "ice on mars", "space mystery", "unexplained signal from space"],
+  "reddit_queries": ["star pulses SETI", "Alba Mons glaciers", "star engulfing companion"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Meteoroid", "Bolide", "Dark energy", "Venus", "Europa Clipper", "Cygnus (spacecraft)", "Sonic boom"],
+  "wiki_articles": ["Optical SETI", "Alba Mons", "Glaciers on Mars", "Tycho's Supernova", "Search for extraterrestrial intelligence", "Twinkling"],
   "channel_stats": true
 }
