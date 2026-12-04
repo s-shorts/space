@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-04-0241-space-mystery",
+  "id": "2026-12-04-0641-alienscale",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["star blinked twice mystery", "stars blinking aliens shorts", "hd 89389", "mars glaciers volcano", "ice on mars shorts", "star swallowed its companion", "tycho supernova", "abell 35 nebula", "unexplained space signal shorts", "space mystery shorts", "space mystery hindi", "mysterious star dimming"],
   "shorts_only": true,
-  "suggest": ["star blinking", "why do stars blink", "mars glaciers", "ice on mars", "space mystery", "unexplained signal from space"],
-  "reddit_queries": ["star pulses SETI", "Alba Mons glaciers", "star engulfing companion"],
+  "youtube_queries": ["black hole size comparison", "biggest black hole in the universe", "ton 618 size comparison shorts", "biggest star size comparison", "biggest star in the universe shorts", "rarest planet ever found", "rogue planet shorts", "titan methane lakes", "how big is a black hole", "sabse bada black hole", "star size comparison shorts", "black hole size comparison shorts"],
+  "suggest": ["black hole size", "biggest black hole", "biggest star", "how big is", "size comparison", "rarest planet", "sabse bada"],
+  "reddit_queries": ["biggest black hole", "biggest star", "rogue planet", "TON 618"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Optical SETI", "Alba Mons", "Glaciers on Mars", "Tycho's Supernova", "Search for extraterrestrial intelligence", "Twinkling"],
+  "wiki_articles": ["TON 618", "List of most massive black holes", "Stephenson 2-18", "UY Scuti", "List of largest stars", "Rogue planet", "Titan (moon)", "Phoenix A", "Supermassive black hole"],
   "channel_stats": true
 }
