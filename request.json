@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-04-1041-earthscale",
+  "id": "2026-12-04-2041-trending2",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["what is under antarctica ice", "antarctica ice thickness shorts", "mountains under antarctica", "biggest cave in the world", "son doong cave shorts", "largest waterfall in the world underwater", "denmark strait cataract", "how deep is the ocean comparison", "biggest crater on earth", "how big is the sahara desert", "antarctica ke niche kya hai", "earth size comparison shorts"],
-  "suggest": ["what is under antarctica", "how thick is antarctica ice", "biggest cave in the world", "largest waterfall in the world", "how deep is", "how big is the sahara", "antarctica ke niche"],
-  "reddit_queries": ["under antarctica ice", "son doong", "denmark strait cataract", "biggest crater earth"],
+  "youtube_queries": ["snake island brazil", "snake island shorts", "golden lancehead snake island", "planet x2 hidden planet", "hidden planet beyond neptune shorts", "fastest neutron star escape", "runaway star shorts", "antarctic lake mystery", "aurora tonight december 2026", "venus moon conjunction december 2026", "nullarbor caves", "planet nine 2026"],
+  "suggest": ["snake island", "golden lancehead", "hidden planet beyond", "planet x", "runaway neutron star", "aurora tonight", "venus and moon"],
+  "reddit_queries": ["snake island DNA", "planet beyond neptune", "neutron star speed"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Antarctic ice sheet", "Gamburtsev Mountain Range", "Lake Vostok", "Hang Sơn Đoòng", "Denmark Strait cataract", "Vredefort impact structure", "Sahara", "Denman Glacier", "Antarctica"],
+  "wiki_articles": ["Ilha da Queimada Grande", "Golden lancehead", "Planet Nine", "Hypothetical planets of the Solar System", "Neutron star", "Aurora", "Nullarbor Plain"],
   "channel_stats": true
 }
