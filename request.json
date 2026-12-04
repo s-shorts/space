@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-04-2041-trending2",
+  "id": "2026-12-05-0241-spacemystery",
   "region": "US",
   "compare_region": "IN",
+  "youtube_queries": ["milky way spiral arm may not exist", "milky way map wrong shorts", "how many arms does the milky way have", "impossible black holes james webb shorts", "two monster black holes early universe", "saturn hexagon", "saturn hexagon shorts", "signal from space no explanation shorts", "tabby's star", "space mystery shorts", "milky way great wave", "blazar neutrino"],
   "shorts_only": true,
-  "youtube_queries": ["snake island brazil", "snake island shorts", "golden lancehead snake island", "planet x2 hidden planet", "hidden planet beyond neptune shorts", "fastest neutron star escape", "runaway star shorts", "antarctic lake mystery", "aurora tonight december 2026", "venus moon conjunction december 2026", "nullarbor caves", "planet nine 2026"],
-  "suggest": ["snake island", "golden lancehead", "hidden planet beyond", "planet x", "runaway neutron star", "aurora tonight", "venus and moon"],
-  "reddit_queries": ["snake island DNA", "planet beyond neptune", "neutron star speed"],
+  "suggest": ["milky way arms", "milky way spiral", "saturn hexagon", "unexplained signal from space", "space mystery", "black holes too big"],
+  "reddit_queries": ["milky way spiral arm", "saturn hexagon", "impossible black holes webb", "norma arm"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Ilha da Queimada Grande", "Golden lancehead", "Planet Nine", "Hypothetical planets of the Solar System", "Neutron star", "Aurora", "Nullarbor Plain"],
+  "wiki_articles": ["Milky Way", "Norma Arm", "Saturn's hexagon", "Tabby's Star", "Supermassive black hole", "PKS 2155-304", "Spiral galaxy"],
   "channel_stats": true
 }
