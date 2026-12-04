@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-04-0641-alienscale",
+  "id": "2026-12-04-1041-earthscale",
   "region": "US",
   "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["black hole size comparison", "biggest black hole in the universe", "ton 618 size comparison shorts", "biggest star size comparison", "biggest star in the universe shorts", "rarest planet ever found", "rogue planet shorts", "titan methane lakes", "how big is a black hole", "sabse bada black hole", "star size comparison shorts", "black hole size comparison shorts"],
-  "suggest": ["black hole size", "biggest black hole", "biggest star", "how big is", "size comparison", "rarest planet", "sabse bada"],
-  "reddit_queries": ["biggest black hole", "biggest star", "rogue planet", "TON 618"],
+  "youtube_queries": ["what is under antarctica ice", "antarctica ice thickness shorts", "mountains under antarctica", "biggest cave in the world", "son doong cave shorts", "largest waterfall in the world underwater", "denmark strait cataract", "how deep is the ocean comparison", "biggest crater on earth", "how big is the sahara desert", "antarctica ke niche kya hai", "earth size comparison shorts"],
+  "suggest": ["what is under antarctica", "how thick is antarctica ice", "biggest cave in the world", "largest waterfall in the world", "how deep is", "how big is the sahara", "antarctica ke niche"],
+  "reddit_queries": ["under antarctica ice", "son doong", "denmark strait cataract", "biggest crater earth"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["TON 618", "List of most massive black holes", "Stephenson 2-18", "UY Scuti", "List of largest stars", "Rogue planet", "Titan (moon)", "Phoenix A", "Supermassive black hole"],
+  "wiki_articles": ["Antarctic ice sheet", "Gamburtsev Mountain Range", "Lake Vostok", "Hang Sơn Đoòng", "Denmark Strait cataract", "Vredefort impact structure", "Sahara", "Denman Glacier", "Antarctica"],
   "channel_stats": true
 }
