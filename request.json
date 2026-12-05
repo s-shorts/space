@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-05-0241-spacemystery",
+  "id": "2026-12-05-0641-alien-scale",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["milky way spiral arm may not exist", "milky way map wrong shorts", "how many arms does the milky way have", "impossible black holes james webb shorts", "two monster black holes early universe", "saturn hexagon", "saturn hexagon shorts", "signal from space no explanation shorts", "tabby's star", "space mystery shorts", "milky way great wave", "blazar neutrino"],
+  "youtube_queries": ["biggest star in the universe", "biggest star size comparison shorts", "rogue planet", "rogue planet shorts", "rarest planet ever found", "eyeball planet", "lava planet shorts", "titan methane lakes", "how big is the sun compared to earth", "star size comparison shorts", "biggest planet ever found", "planet with glass rain"],
   "shorts_only": true,
-  "suggest": ["milky way arms", "milky way spiral", "saturn hexagon", "unexplained signal from space", "space mystery", "black holes too big"],
-  "reddit_queries": ["milky way spiral arm", "saturn hexagon", "impossible black holes webb", "norma arm"],
+  "suggest": ["biggest star in the", "star size comparison", "rogue planet", "rarest planet", "how big is the sun", "biggest planet"],
+  "reddit_queries": ["biggest star", "rogue planet", "Stephenson 2-18"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Milky Way", "Norma Arm", "Saturn's hexagon", "Tabby's Star", "Supermassive black hole", "PKS 2155-304", "Spiral galaxy"],
+  "wiki_articles": ["Stephenson 2-18", "UY Scuti", "List of largest stars", "Rogue planet", "Betelgeuse", "WOH G64", "Titan (moon)", "HD 189733 b"],
   "channel_stats": true
 }
