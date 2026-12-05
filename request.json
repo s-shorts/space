@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-05-0641-alien-scale",
+  "id": "2026-12-05-1041-earth",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["biggest star in the universe", "biggest star size comparison shorts", "rogue planet", "rogue planet shorts", "rarest planet ever found", "eyeball planet", "lava planet shorts", "titan methane lakes", "how big is the sun compared to earth", "star size comparison shorts", "biggest planet ever found", "planet with glass rain"],
+  "youtube_queries": ["how big is the sahara", "sahara desert size comparison shorts", "son doong cave", "biggest cave in the world shorts", "lake baikal", "deepest lake in the world shorts", "biggest waterfall in the world underwater", "denmark strait cataract shorts", "vredefort crater", "biggest crater on earth shorts", "mauna kea tallest mountain", "tallest mountain in the world shorts"],
   "shorts_only": true,
-  "suggest": ["biggest star in the", "star size comparison", "rogue planet", "rarest planet", "how big is the sun", "biggest planet"],
-  "reddit_queries": ["biggest star", "rogue planet", "Stephenson 2-18"],
+  "suggest": ["how big is the sahara", "biggest cave in the world", "deepest lake in the world", "biggest waterfall in the world", "biggest crater on earth", "tallest mountain in the world", "how deep is", "lake baikal"],
+  "reddit_queries": ["Son Doong", "Lake Baikal", "Sahara desert size", "Denmark Strait cataract"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Stephenson 2-18", "UY Scuti", "List of largest stars", "Rogue planet", "Betelgeuse", "WOH G64", "Titan (moon)", "HD 189733 b"],
+  "wiki_articles": ["Sahara", "Hang Sơn Đoòng", "Lake Baikal", "Denmark Strait cataract", "Vredefort impact structure", "Mauna Kea", "Angel Falls", "Grand Canyon"],
   "channel_stats": true
 }
