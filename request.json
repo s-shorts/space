@@ -1,47 +1,6 @@
-{
- "id": "2026-12-06-1441-whatif",
- "region": "US",
- "compare_region": "IN",
- "shorts_only": true,
- "youtube_queries": [
-  "what if the sun disappeared",
-  "what if the sun disappeared shorts",
-  "what if earth's core stopped spinning",
-  "what if earth lost its atmosphere",
-  "what if earth lost its atmosphere shorts",
-  "what if earth was closer to the sun",
-  "what if the moon was twice as close",
-  "what if earth had no gravity for a second",
-  "what if venus replaced earth",
-  "what if the sun turned off"
- ],
- "suggest": [
-  "what if the sun",
-  "what if earth lost",
-  "what if earth's",
-  "what if the moon",
-  "what if earth was"
- ],
- "reddit_queries": [
-  "what if the sun disappeared",
-  "what if earth lost its atmosphere"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Sun",
-  "Atmosphere of Earth",
-  "Earth's inner core",
-  "Speed of gravity",
-  "Venus"
- ],
- "channel_stats": true
-}
+{"id":"2026-12-06-1741-trending","region":"US","compare_region":"IN","shorts_only":true,
+"youtube_queries":["europa clipper earth flyby","europa clipper shorts","gravity assist explained","gravity assist shorts","kilauea eruption episode 58","kilauea lava fountain shorts","webb pristine galaxy","skyquake mystery","skyquake shorts","sky trumpet sound","jellyfish ufo alaska","el nino sea level california"],
+"suggest":["europa clipper","gravity assist","kilauea","skyquake","webb telescope","geminids"],
+"reddit_queries":["europa clipper","skyquake","kilauea","webb telescope"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Europa Clipper","Gravity assist","Kīlauea","Skyquake","Geminids","Thirty Meter Telescope"],"channel_stats":true}
