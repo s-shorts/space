@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-05-1041-earth",
+  "id": "2026-12-06-1041-research",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["how big is the sahara", "sahara desert size comparison shorts", "son doong cave", "biggest cave in the world shorts", "lake baikal", "deepest lake in the world shorts", "biggest waterfall in the world underwater", "denmark strait cataract shorts", "vredefort crater", "biggest crater on earth shorts", "mauna kea tallest mountain", "tallest mountain in the world shorts"],
+  "youtube_queries": ["biggest star in the universe", "star size comparison shorts", "rogue planet", "planet with no sun shorts", "olympus mons vs everest", "universe size comparison", "lost city mantle drilling", "mariana trench vs everest shorts", "planet that rains glass", "how big is the sun compared to", "rarest planet ever found", "titan methane lakes shorts"],
   "shorts_only": true,
-  "suggest": ["how big is the sahara", "biggest cave in the world", "deepest lake in the world", "biggest waterfall in the world", "biggest crater on earth", "tallest mountain in the world", "how deep is", "lake baikal"],
-  "reddit_queries": ["Son Doong", "Lake Baikal", "Sahara desert size", "Denmark Strait cataract"],
+  "suggest": ["biggest star in the universe", "how big is the sun", "what is a rogue planet", "olympus mons", "size of the universe", "how deep is the ocean", "what happens if a planet has no sun", "largest volcano in the solar system"],
+  "reddit_queries": ["biggest star", "rogue planet", "Olympus Mons", "mantle drilling"],
   "trends_geo": ["US", "IN", "GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Sahara", "Hang Sơn Đoòng", "Lake Baikal", "Denmark Strait cataract", "Vredefort impact structure", "Mauna Kea", "Angel Falls", "Grand Canyon"],
+  "wiki_articles": ["UY Scuti", "Rogue planet", "Olympus Mons", "Stephenson 2-18", "Betelgeuse", "Mariana Trench", "Atlantis Massif", "Titan (moon)"],
   "channel_stats": true
 }
