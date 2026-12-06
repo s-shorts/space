@@ -1,14 +1,47 @@
 {
-  "id": "2026-12-06-1041-research",
-  "region": "US",
-  "compare_region": "IN",
-  "youtube_queries": ["biggest star in the universe", "star size comparison shorts", "rogue planet", "planet with no sun shorts", "olympus mons vs everest", "universe size comparison", "lost city mantle drilling", "mariana trench vs everest shorts", "planet that rains glass", "how big is the sun compared to", "rarest planet ever found", "titan methane lakes shorts"],
-  "shorts_only": true,
-  "suggest": ["biggest star in the universe", "how big is the sun", "what is a rogue planet", "olympus mons", "size of the universe", "how deep is the ocean", "what happens if a planet has no sun", "largest volcano in the solar system"],
-  "reddit_queries": ["biggest star", "rogue planet", "Olympus Mons", "mantle drilling"],
-  "trends_geo": ["US", "IN", "GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["UY Scuti", "Rogue planet", "Olympus Mons", "Stephenson 2-18", "Betelgeuse", "Mariana Trench", "Atlantis Massif", "Titan (moon)"],
-  "channel_stats": true
+ "id": "2026-12-06-1441-whatif",
+ "region": "US",
+ "compare_region": "IN",
+ "shorts_only": true,
+ "youtube_queries": [
+  "what if the sun disappeared",
+  "what if the sun disappeared shorts",
+  "what if earth's core stopped spinning",
+  "what if earth lost its atmosphere",
+  "what if earth lost its atmosphere shorts",
+  "what if earth was closer to the sun",
+  "what if the moon was twice as close",
+  "what if earth had no gravity for a second",
+  "what if venus replaced earth",
+  "what if the sun turned off"
+ ],
+ "suggest": [
+  "what if the sun",
+  "what if earth lost",
+  "what if earth's",
+  "what if the moon",
+  "what if earth was"
+ ],
+ "reddit_queries": [
+  "what if the sun disappeared",
+  "what if earth lost its atmosphere"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Sun",
+  "Atmosphere of Earth",
+  "Earth's inner core",
+  "Speed of gravity",
+  "Venus"
+ ],
+ "channel_stats": true
 }
