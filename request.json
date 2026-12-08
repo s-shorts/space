@@ -1,7 +1,14 @@
-{"id":"2026-12-08-1441-whatif","region":"US","compare_region":"IN","shorts_only":true,
-"youtube_queries":["what if you fell into jupiter","what if a teaspoon of neutron star fell on earth","what if the oceans disappeared","what if gravity doubled","what if the earth lost its atmosphere","what if the earth's core stopped spinning","what if you fell into saturn","what if oxygen disappeared for 5 seconds","what if a black hole the size of a coin","neutron star spoon shorts","falling into jupiter shorts","what if all the oceans drained shorts"],
-"suggest":["what if you fell","what if the earth","what if a","what happens if you fall into","what if the ocean","what if a teaspoon","what if gravity"],
-"reddit_queries":["fall into jupiter","neutron star teaspoon on earth","drain the oceans"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Jupiter","Neutron star","Micro black hole","Atmosphere of Jupiter","Ocean","Galileo (spacecraft)","Geminids","Metallic hydrogen"],
-"channel_stats":true}
+{
+ "id": "2026-12-08-1755-trending",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": ["osaka purple flash", "japan sky turns purple boom shorts", "roman space telescope first images", "nancy grace roman telescope shorts", "tianwen 2 asteroid sample", "kamoalewa piece of the moon shorts", "mars boulder rows mystery", "geminid meteor shower 2026", "purple lightning shorts"],
+ "shorts_only": true,
+ "suggest": ["osaka purple", "japan purple sky", "roman space telescope", "tianwen 2", "kamo'oalewa", "quasi moon", "why is lightning purple", "mars boulders"],
+ "reddit_queries": ["osaka purple flash", "roman space telescope first images", "tianwen-2 sample"],
+ "trends_geo": ["US","IN","GB"],
+ "wiki_top": true,
+ "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Nancy Grace Roman Space Telescope", "Tianwen-2", "469219 Kamoʻoalewa", "Lightning", "Geminids"],
+ "channel_stats": true
+}
