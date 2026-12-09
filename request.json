@@ -1,14 +1,12 @@
 {
- "id": "2026-12-09-1050-research-pick",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": ["how big is the universe shorts", "universe size comparison", "biggest star in the universe", "hottest planet ever found", "lava planet shorts", "strangest planet ever found", "planet with two suns", "what happens if a black hole passes earth", "cosmic dark age ended", "mysterious signal from space shorts", "geminid meteor shower 2026", "roman space telescope"],
+ "id": "2026-12-09-1441-whatif",
+ "region": "US", "compare_region": "IN",
  "shorts_only": true,
- "suggest": ["how big is the universe", "biggest star in", "hottest planet", "planet with two", "size comparison of", "what is the strangest planet", "how big is the milky way"],
- "reddit_queries": ["universe size comparison", "strangest exoplanet", "cosmic dark age"],
+ "youtube_queries": ["what if earth's core stopped spinning","what if earth lost its atmosphere","what if the sun was twice as big","what if a neutron star passed earth","what if betelgeuse replaced the sun","what if saturn replaced the moon","what if earth had no moon shorts","what if earth stopped orbiting the sun","what if the earth's core stopped spinning shorts","what if earth had no atmosphere shorts"],
+ "suggest": ["what if earth's core","what if earth lost its","what if the sun was","what if a neutron star","what if earth had no","what if the moon was"],
+ "reddit_queries": ["what if earth core stopped","what if earth lost atmosphere","what if sun twice as big"],
  "trends_geo": ["US","IN","GB"],
- "wiki_top": true,
- "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Observable universe", "UY Scuti", "Hot Jupiter", "Lava planet", "Tatooine (planet)", "Reionization", "Geminids", "Nancy Grace Roman Space Telescope"],
+ "wiki_top": true, "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Earth's inner core","Atmosphere of Earth","Sun","Neutron star","Betelgeuse","Earth's outer core"],
  "channel_stats": true
 }
