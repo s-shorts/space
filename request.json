@@ -1,12 +1,12 @@
 {
- "id": "2026-12-09-1441-whatif",
+ "id": "2026-12-09-1741-trending",
  "region": "US", "compare_region": "IN",
  "shorts_only": true,
- "youtube_queries": ["what if earth's core stopped spinning","what if earth lost its atmosphere","what if the sun was twice as big","what if a neutron star passed earth","what if betelgeuse replaced the sun","what if saturn replaced the moon","what if earth had no moon shorts","what if earth stopped orbiting the sun","what if the earth's core stopped spinning shorts","what if earth had no atmosphere shorts"],
- "suggest": ["what if earth's core","what if earth lost its","what if the sun was","what if a neutron star","what if earth had no","what if the moon was"],
- "reddit_queries": ["what if earth core stopped","what if earth lost atmosphere","what if sun twice as big"],
+ "youtube_queries": ["little red dots webb mystery","hole punch cloud","space station air leak","mysterious new cosmic object","wandering supermassive black hole","northern lights december 2026","sundog halo sky mystery","asteroid close approach this week","geminids 2026 shorts","universe mystery shorts","unexplained space signal","earth strange sound sky"],
+ "suggest": ["little red dots","space station leak","strange object in space","mystery in the sky","black hole just","nasa just"],
+ "reddit_queries": ["space mystery","webb telescope","strange sky phenomenon","ISS leak"],
  "trends_geo": ["US","IN","GB"],
  "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Earth's inner core","Atmosphere of Earth","Sun","Neutron star","Betelgeuse","Earth's outer core"],
+ "wiki_articles": ["Little red dots (astronomy)","Hole punch cloud","International Space Station","Geminids","Sun dog","Betelgeuse"],
  "channel_stats": true
 }
