@@ -1,55 +1,8 @@
-{
- "id": "2026-12-10-1441-whatif",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": [
-  "what if earth tilted 90 degrees",
-  "earth tilt 90 degrees shorts",
-  "what if earth was tilted like uranus",
-  "what if earth was tidally locked",
-  "tidally locked earth shorts",
-  "what if the sun was twice as big",
-  "what if saturn replaced the moon",
-  "what if a neutron star hit earth",
-  "what if the sun was 10 times brighter",
-  "what if earth had no seasons shorts",
-  "winter solstice 2026 shorts",
-  "what if the moon was twice as close"
- ],
- "shorts_only": true,
- "suggest": [
-  "what if earth tilted",
-  "what if earth was tidally locked",
-  "what if the sun was bigger",
-  "what if earth was closer to the moon",
-  "what if saturn",
-  "what if a neutron star",
-  "what if earth stopped orbiting",
-  "what if the sun was red"
- ],
- "reddit_queries": [
-  "what if earth was tilted 90 degrees",
-  "tidally locked earth",
-  "winter solstice 2026"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Axial tilt",
-  "Tidal locking",
-  "Winter solstice",
-  "Uranus",
-  "Eyeball planet",
-  "Neutron star",
-  "Solstice"
- ],
- "channel_stats": true
-}
+{"id":"2026-12-10-1741-trending","region":"US","compare_region":"IN",
+"youtube_queries":["sun mystery solved","why is the sun's corona hotter than the surface","coronal heating problem","sun sound waves solar wind","sun corona shorts","parker solar probe sun","roman space telescope first images","geminid meteor shower 2026","triple star system 28 light years","sun silver mystery"],
+"shorts_only":true,
+"suggest":["sun mystery","why is the sun's corona","why is the sun's atmosphere hotter","roman space telescope","sun hotter outside"],
+"reddit_queries":["sun corona heating mystery","roman space telescope first images"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Solar corona","Coronal heating problem","Solar wind","Alfvén wave","Nancy Grace Roman Space Telescope","Geminids"],
+"channel_stats":true}
