@@ -1,12 +1,56 @@
 {
- "id": "2026-12-09-1741-trending",
- "region": "US", "compare_region": "IN",
+ "id": "2026-12-10-1041-research",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "denmark strait cataract",
+  "underwater waterfall shorts",
+  "vredefort crater",
+  "largest asteroid impact on earth",
+  "olympus mons vs everest",
+  "universe size comparison",
+  "danakil depression",
+  "hottest place on earth shorts",
+  "how deep is the earth shorts",
+  "earth's inner core shorts",
+  "amazon flying rivers",
+  "unexplained signal from space shorts"
+ ],
  "shorts_only": true,
- "youtube_queries": ["little red dots webb mystery","hole punch cloud","space station air leak","mysterious new cosmic object","wandering supermassive black hole","northern lights december 2026","sundog halo sky mystery","asteroid close approach this week","geminids 2026 shorts","universe mystery shorts","unexplained space signal","earth strange sound sky"],
- "suggest": ["little red dots","space station leak","strange object in space","mystery in the sky","black hole just","nasa just"],
- "reddit_queries": ["space mystery","webb telescope","strange sky phenomenon","ISS leak"],
- "trends_geo": ["US","IN","GB"],
- "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Little red dots (astronomy)","Hole punch cloud","International Space Station","Geminids","Sun dog","Betelgeuse"],
+ "suggest": [
+  "underwater waterfall",
+  "vredefort crater",
+  "olympus mons",
+  "how big is the universe",
+  "hottest place on earth",
+  "what is inside the earth",
+  "largest crater on earth",
+  "biggest volcano"
+ ],
+ "reddit_queries": [
+  "underwater waterfall denmark strait",
+  "vredefort crater",
+  "olympus mons",
+  "space mystery"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Denmark Strait cataract",
+  "Vredefort impact structure",
+  "Olympus Mons",
+  "Danakil Depression",
+  "Observable universe",
+  "Earth's inner core",
+  "Valles Marineris"
+ ],
  "channel_stats": true
 }
