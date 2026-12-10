@@ -1,37 +1,36 @@
 {
- "id": "2026-12-10-1041-research",
+ "id": "2026-12-10-1441-whatif",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "denmark strait cataract",
-  "underwater waterfall shorts",
-  "vredefort crater",
-  "largest asteroid impact on earth",
-  "olympus mons vs everest",
-  "universe size comparison",
-  "danakil depression",
-  "hottest place on earth shorts",
-  "how deep is the earth shorts",
-  "earth's inner core shorts",
-  "amazon flying rivers",
-  "unexplained signal from space shorts"
+  "what if earth tilted 90 degrees",
+  "earth tilt 90 degrees shorts",
+  "what if earth was tilted like uranus",
+  "what if earth was tidally locked",
+  "tidally locked earth shorts",
+  "what if the sun was twice as big",
+  "what if saturn replaced the moon",
+  "what if a neutron star hit earth",
+  "what if the sun was 10 times brighter",
+  "what if earth had no seasons shorts",
+  "winter solstice 2026 shorts",
+  "what if the moon was twice as close"
  ],
  "shorts_only": true,
  "suggest": [
-  "underwater waterfall",
-  "vredefort crater",
-  "olympus mons",
-  "how big is the universe",
-  "hottest place on earth",
-  "what is inside the earth",
-  "largest crater on earth",
-  "biggest volcano"
+  "what if earth tilted",
+  "what if earth was tidally locked",
+  "what if the sun was bigger",
+  "what if earth was closer to the moon",
+  "what if saturn",
+  "what if a neutron star",
+  "what if earth stopped orbiting",
+  "what if the sun was red"
  ],
  "reddit_queries": [
-  "underwater waterfall denmark strait",
-  "vredefort crater",
-  "olympus mons",
-  "space mystery"
+  "what if earth was tilted 90 degrees",
+  "tidally locked earth",
+  "winter solstice 2026"
  ],
  "trends_geo": [
   "US",
@@ -44,13 +43,13 @@
   "hi"
  ],
  "wiki_articles": [
-  "Denmark Strait cataract",
-  "Vredefort impact structure",
-  "Olympus Mons",
-  "Danakil Depression",
-  "Observable universe",
-  "Earth's inner core",
-  "Valles Marineris"
+  "Axial tilt",
+  "Tidal locking",
+  "Winter solstice",
+  "Uranus",
+  "Eyeball planet",
+  "Neutron star",
+  "Solstice"
  ],
  "channel_stats": true
 }
