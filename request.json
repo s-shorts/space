@@ -1,34 +1,33 @@
 {
- "id": "2026-12-11-1041-research",
+ "id": "2026-12-11-1441-whatif",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "how long to drive to the sun",
-  "how long would it take to fly to the moon",
-  "universe size comparison",
-  "how many earths fit in the sun",
-  "olympus mons vs everest",
-  "how big is the milky way",
-  "speed of light road trip",
-  "biggest thing in the universe shorts",
-  "how fast is earth moving",
-  "how far is the sun in time shorts",
-  "what if you drove to the moon",
-  "size of the observable universe"
+  "what if the sun was twice as big",
+  "what if earth core stopped spinning",
+  "what if earth was tidally locked",
+  "what if a neutron star hit earth",
+  "what if the moon was twice as close",
+  "what if all the oceans disappeared",
+  "what if gravity doubled on earth",
+  "what if the moon was as close as the iss",
+  "what if earth had no water",
+  "what if sun was twice as big shorts",
+  "what if earth stopped orbiting the sun",
+  "what if earth was 10 times bigger"
  ],
- "shorts_only": true,
  "suggest": [
-  "how long to drive to",
-  "how many earths fit in",
-  "how big is the",
-  "how far is the sun",
-  "how fast is",
-  "what is the biggest"
+  "what if the sun",
+  "what if the moon",
+  "what if earth was",
+  "what if gravity",
+  "what if the oceans",
+  "what if a neutron star"
  ],
  "reddit_queries": [
-  "space scale comparison",
-  "how long to get to the sun",
-  "strangest thing in space this week"
+  "what if earth",
+  "what if the sun was bigger",
+  "what if the moon was closer"
  ],
  "trends_geo": [
   "US",
@@ -42,11 +41,12 @@
  ],
  "wiki_articles": [
   "Sun",
-  "Observable universe",
-  "Olympus Mons",
-  "Milky Way",
-  "Speed of light",
-  "Geminids"
+  "Tidal locking",
+  "Neutron star",
+  "Tide",
+  "Earth's inner core",
+  "Surface gravity",
+  "Roche limit"
  ],
  "channel_stats": true
 }
