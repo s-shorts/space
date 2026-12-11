@@ -1,8 +1,52 @@
-{"id":"2026-12-10-1741-trending","region":"US","compare_region":"IN",
-"youtube_queries":["sun mystery solved","why is the sun's corona hotter than the surface","coronal heating problem","sun sound waves solar wind","sun corona shorts","parker solar probe sun","roman space telescope first images","geminid meteor shower 2026","triple star system 28 light years","sun silver mystery"],
-"shorts_only":true,
-"suggest":["sun mystery","why is the sun's corona","why is the sun's atmosphere hotter","roman space telescope","sun hotter outside"],
-"reddit_queries":["sun corona heating mystery","roman space telescope first images"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Solar corona","Coronal heating problem","Solar wind","Alfvén wave","Nancy Grace Roman Space Telescope","Geminids"],
-"channel_stats":true}
+{
+ "id": "2026-12-11-1041-research",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "how long to drive to the sun",
+  "how long would it take to fly to the moon",
+  "universe size comparison",
+  "how many earths fit in the sun",
+  "olympus mons vs everest",
+  "how big is the milky way",
+  "speed of light road trip",
+  "biggest thing in the universe shorts",
+  "how fast is earth moving",
+  "how far is the sun in time shorts",
+  "what if you drove to the moon",
+  "size of the observable universe"
+ ],
+ "shorts_only": true,
+ "suggest": [
+  "how long to drive to",
+  "how many earths fit in",
+  "how big is the",
+  "how far is the sun",
+  "how fast is",
+  "what is the biggest"
+ ],
+ "reddit_queries": [
+  "space scale comparison",
+  "how long to get to the sun",
+  "strangest thing in space this week"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Sun",
+  "Observable universe",
+  "Olympus Mons",
+  "Milky Way",
+  "Speed of light",
+  "Geminids"
+ ],
+ "channel_stats": true
+}
