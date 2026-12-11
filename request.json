@@ -1,33 +1,30 @@
 {
- "id": "2026-12-11-1441-whatif",
+ "id": "2026-12-11-1741-trending",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "what if the sun was twice as big",
-  "what if earth core stopped spinning",
-  "what if earth was tidally locked",
-  "what if a neutron star hit earth",
-  "what if the moon was twice as close",
-  "what if all the oceans disappeared",
-  "what if gravity doubled on earth",
-  "what if the moon was as close as the iss",
-  "what if earth had no water",
-  "what if sun was twice as big shorts",
-  "what if earth stopped orbiting the sun",
-  "what if earth was 10 times bigger"
+  "roman space telescope first images",
+  "roman telescope shorts",
+  "geminid meteor shower tonight",
+  "geminids shorts",
+  "gaia 2.8 billion stars",
+  "how many stars in one photo",
+  "biggest telescope image ever",
+  "december 2026 sky",
+  "cold moon december 2026",
+  "meteor shower tonight shorts"
  ],
  "suggest": [
-  "what if the sun",
-  "what if the moon",
-  "what if earth was",
-  "what if gravity",
-  "what if the oceans",
-  "what if a neutron star"
+  "roman space telescope",
+  "geminid meteor shower",
+  "nasa new telescope",
+  "gaia map",
+  "meteors per hour"
  ],
  "reddit_queries": [
-  "what if earth",
-  "what if the sun was bigger",
-  "what if the moon was closer"
+  "roman space telescope first images",
+  "geminids 2026",
+  "gaia dr4"
  ],
  "trends_geo": [
   "US",
@@ -40,13 +37,12 @@
   "hi"
  ],
  "wiki_articles": [
-  "Sun",
-  "Tidal locking",
-  "Neutron star",
-  "Tide",
-  "Earth's inner core",
-  "Surface gravity",
-  "Roche limit"
+  "Nancy Grace Roman Space Telescope",
+  "Geminids",
+  "Gaia (spacecraft)",
+  "3200 Phaethon",
+  "Ursids"
  ],
- "channel_stats": true
+ "channel_stats": true,
+ "shorts_only": true
 }
