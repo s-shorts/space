@@ -1,48 +1,27 @@
 {
- "id": "2026-12-11-1741-trending",
+ "id": "2026-12-12-1041-research",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "roman space telescope first images",
-  "roman telescope shorts",
-  "geminid meteor shower tonight",
-  "geminids shorts",
-  "gaia 2.8 billion stars",
-  "how many stars in one photo",
-  "biggest telescope image ever",
-  "december 2026 sky",
-  "cold moon december 2026",
-  "meteor shower tonight shorts"
- ],
- "suggest": [
-  "roman space telescope",
-  "geminid meteor shower",
-  "nasa new telescope",
-  "gaia map",
-  "meteors per hour"
- ],
- "reddit_queries": [
-  "roman space telescope first images",
+  "how fast are we moving through space",
+  "you are moving 2 million km/h",
+  "how long does light take to leave the sun",
+  "photon sun core 100000 years",
+  "how many earths fit in the sun",
+  "more stars than grains of sand",
+  "how many stars in the universe",
+  "olympus mons vs everest",
+  "how fast is earth moving shorts",
+  "speed of the milky way through space",
   "geminids 2026",
-  "gaia dr4"
+  "december 2026 space news"
  ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
+ "suggest": ["how fast is earth moving", "how long does sunlight take to leave the sun", "how many earths fit in the sun", "how many stars are in the universe", "speed of earth through space"],
+ "reddit_queries": ["how fast are we moving through space", "sunlight 100000 years sun core", "how many stars in the universe"],
+ "trends_geo": ["US", "IN", "GB"],
  "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Nancy Grace Roman Space Telescope",
-  "Geminids",
-  "Gaia (spacecraft)",
-  "3200 Phaethon",
-  "Ursids"
- ],
+ "wiki_top_langs": ["en", "hi"],
+ "wiki_articles": ["Geminids", "Sun", "Milky Way", "Observable universe", "Great Attractor", "Cosmic microwave background", "Olympus Mons", "Solar core"],
  "channel_stats": true,
  "shorts_only": true
 }
