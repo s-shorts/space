@@ -1,50 +1,23 @@
 {
- "id": "2026-12-13-1441-whatif",
+ "id": "2026-12-13-1741-trending",
  "region": "US",
  "compare_region": "IN",
  "shorts_only": true,
  "youtube_queries": [
-  "what if a spoonful of neutron star appeared on earth",
-  "neutron star teaspoon shorts",
-  "what if everyone on earth jumped at once",
-  "what if a grain of sand hit earth at the speed of light",
-  "what if humans disappeared",
-  "what if the dinosaur asteroid hit today",
-  "what if a supernova exploded near earth",
-  "what if oxygen doubled",
-  "what if earth",
-  "what if shorts space"
+  "christmas eve supermoon 2026",
+  "closest supermoon since 2018 shorts",
+  "earthquake triggers another earthquake thousands of miles away",
+  "earthquake today shorts",
+  "kilauea eruption today",
+  "asteroid passing earth closer than the moon",
+  "antarctica ice shelf melting shorts",
+  "biggest full moon of the year"
  ],
- "suggest": [
-  "what if a spoon of neutron star",
-  "what if everyone jumped",
-  "what if a supernova",
-  "what if earth",
-  "what if a grain of sand",
-  "what if humans",
-  "what if you touched a neutron star"
- ],
- "reddit_queries": [
-  "spoonful neutron star",
-  "what if everyone jumped at once",
-  "nearby supernova earth"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
+ "suggest": ["christmas supermoon", "supermoon december", "can one earthquake trigger", "asteroid december", "earthquake today", "biggest moon", "kilauea"],
+ "reddit_queries": ["christmas supermoon", "earthquake triggering earthquake", "asteroid closer than moon"],
+ "trends_geo": ["US", "IN", "GB"],
  "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Neutron star",
-  "Supernova",
-  "Near-Earth supernova",
-  "Geminids",
-  "Chicxulub crater"
- ],
+ "wiki_top_langs": ["en", "hi"],
+ "wiki_articles": ["Supermoon", "Full moon", "Kīlauea", "Remotely triggered earthquakes", "Antarctic ice sheet"],
  "channel_stats": true
 }
