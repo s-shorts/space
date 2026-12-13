@@ -1,14 +1,14 @@
 {
- "id": "2026-12-12-1741-trending",
+ "id": "2026-12-13-1041-research",
  "region": "US",
  "compare_region": "IN",
- "youtube_queries": ["geminid meteor shower 2026", "geminid meteor shower tonight", "geminids shorts", "supermoon december 2026", "closest supermoon in 9 years", "asteroid passing closer than the moon", "asteroid december 2026", "giant blob of heat inside the moon", "moon mystery shorts 2026", "meteor shower kab hai", "northern lights december 2026", "space news shorts"],
- "suggest": ["geminid", "meteor shower", "supermoon december", "asteroid today", "shooting stars", "meteor shower kab", "moon december 2026"],
- "reddit_queries": ["geminids 2026", "supermoon december 2026", "moon heat blob"],
+ "shorts_only": true,
+ "youtube_queries": ["loudest sound ever recorded", "krakatoa sound shorts", "biggest living thing on earth", "honey fungus largest organism", "tallest wave ever recorded", "how far have our radio signals travelled", "aliens can't hear us radio bubble", "son doong cave", "largest cave in the world", "biggest waves in history shorts"],
+ "suggest": ["loudest sound ever", "biggest living thing", "tallest wave", "how far have our radio signals", "what is the biggest organism", "how loud was krakatoa", "biggest cave", "how far has our"],
+ "reddit_queries": ["loudest sound Krakatoa", "largest organism fungus Oregon", "radio bubble aliens"],
  "trends_geo": ["US", "IN", "GB"],
  "wiki_top": true,
  "wiki_top_langs": ["en", "hi"],
- "wiki_articles": ["Geminids", "Supermoon", "3200 Phaethon", "Meteor shower", "Moon", "Aurora", "Near-Earth object"],
- "channel_stats": true,
- "shorts_only": true
+ "wiki_articles": ["1883 eruption of Krakatoa", "Armillaria ostoyae", "1958 Lituya Bay earthquake and megatsunami", "Hang Sơn Đoòng", "Arecibo message", "Largest organisms", "Megatsunami"],
+ "channel_stats": true
 }
