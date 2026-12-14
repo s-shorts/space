@@ -1,23 +1,54 @@
 {
- "id": "2026-12-13-1741-trending",
+ "id": "2026-12-14-1041-researchpick",
  "region": "US",
  "compare_region": "IN",
  "shorts_only": true,
  "youtube_queries": [
-  "christmas eve supermoon 2026",
-  "closest supermoon since 2018 shorts",
-  "earthquake triggers another earthquake thousands of miles away",
-  "earthquake today shorts",
-  "kilauea eruption today",
-  "asteroid passing earth closer than the moon",
-  "antarctica ice shelf melting shorts",
-  "biggest full moon of the year"
+  "biggest thing in the universe",
+  "biggest thing in the universe shorts",
+  "largest structure in the universe",
+  "biggest wave ever recorded shorts",
+  "tallest mountain in the solar system",
+  "coldest place in the universe",
+  "fastest thing in the universe shorts",
+  "galaxies moving faster than light",
+  "largest tsunami in history lituya bay",
+  "universe ki sabse badi cheez",
+  "what is the hottest thing in the universe",
+  "how long would it take to cross the universe"
  ],
- "suggest": ["christmas supermoon", "supermoon december", "can one earthquake trigger", "asteroid december", "earthquake today", "biggest moon", "kilauea"],
- "reddit_queries": ["christmas supermoon", "earthquake triggering earthquake", "asteroid closer than moon"],
- "trends_geo": ["US", "IN", "GB"],
+ "suggest": [
+  "biggest thing in the",
+  "largest structure in",
+  "biggest wave",
+  "coldest place in",
+  "tallest mountain in",
+  "faster than light",
+  "universe ki sabse",
+  "what is the biggest"
+ ],
+ "reddit_queries": [
+  "biggest structure universe",
+  "largest megatsunami",
+  "coldest place universe"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
  "wiki_top": true,
- "wiki_top_langs": ["en", "hi"],
- "wiki_articles": ["Supermoon", "Full moon", "Kīlauea", "Remotely triggered earthquakes", "Antarctic ice sheet"],
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Hercules–Corona Borealis Great Wall",
+  "1958 Lituya Bay earthquake and megatsunami",
+  "Olympus Mons",
+  "Boomerang Nebula",
+  "Observable universe",
+  "List of largest cosmic structures"
+ ],
  "channel_stats": true
 }
