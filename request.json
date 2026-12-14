@@ -1,54 +1,7 @@
-{
- "id": "2026-12-14-1041-researchpick",
- "region": "US",
- "compare_region": "IN",
- "shorts_only": true,
- "youtube_queries": [
-  "biggest thing in the universe",
-  "biggest thing in the universe shorts",
-  "largest structure in the universe",
-  "biggest wave ever recorded shorts",
-  "tallest mountain in the solar system",
-  "coldest place in the universe",
-  "fastest thing in the universe shorts",
-  "galaxies moving faster than light",
-  "largest tsunami in history lituya bay",
-  "universe ki sabse badi cheez",
-  "what is the hottest thing in the universe",
-  "how long would it take to cross the universe"
- ],
- "suggest": [
-  "biggest thing in the",
-  "largest structure in",
-  "biggest wave",
-  "coldest place in",
-  "tallest mountain in",
-  "faster than light",
-  "universe ki sabse",
-  "what is the biggest"
- ],
- "reddit_queries": [
-  "biggest structure universe",
-  "largest megatsunami",
-  "coldest place universe"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Hercules–Corona Borealis Great Wall",
-  "1958 Lituya Bay earthquake and megatsunami",
-  "Olympus Mons",
-  "Boomerang Nebula",
-  "Observable universe",
-  "List of largest cosmic structures"
- ],
- "channel_stats": true
-}
+{"id":"2026-12-14-1450-whatif","region":"US","compare_region":"IN",
+"youtube_queries":["what if everyone on earth jumped at once","what if a grain of sand hit earth at the speed of light","what if the sun exploded","what if oxygen disappeared for 5 seconds","what if betelgeuse replaced the sun","what if the moon was twice as close","what if gravity doubled","what if the sun was twice as big","what if oxygen doubled","what if you fell from space","what if gravity disappeared for 5 seconds","what if it never stopped raining"],
+"suggest":["what if earth ","what if the sun ","what if the moon ","what if everyone ","what if a ","what if gravity "],
+"reddit_queries":["everyone jumped at once","grain of sand speed of light"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Speed of light","Betelgeuse","Sun","Gravity","Oxygen","Kinetic energy","Moon"],
+"channel_stats":true}
