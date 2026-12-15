@@ -1,7 +1,50 @@
-{"id":"2026-12-15-1058-nexus-b","region":"US","compare_region":"IN",
-"youtube_queries":["jump on an asteroid","how high can you jump on other planets","jump so high you never come down","philae comet landing bounce","planets fit between earth and moon","what happens if you throw a ball on a comet","You Are Already Where the Big Bang Happened","Point a Flashlight at the Sky and Its Light Never Stops","The Planet Being Eaten Alive by Its Own Star","what if you jump on a comet shorts"],
-"suggest":["can you jump off ","how high can you jump on ","if you jump on ","can all the planets fit ","asteroid gravity "],
-"reddit_queries":["jump off an asteroid","philae bounce"],
-"trends_geo":["US","IN","GB"],"wiki_top":false,
-"wiki_articles":["Escape velocity","Philae (spacecraft)","101955 Bennu","Deimos (moon)","Martian Moons eXploration","67P/Churyumov–Gerasimenko"],
-"channel_stats":true,"channel_limit":24}
+{
+ "id": "2026-12-15-1441-similar",
+ "region": "US",
+ "compare_region": "IN",
+ "shorts_only": true,
+ "youtube_queries": [
+  "space nexus",
+  "space facts shorts",
+  "what if earth shorts",
+  "universe scale shorts",
+  "black hole shorts",
+  "how big is the universe shorts",
+  "if you fell into jupiter shorts",
+  "space story shorts",
+  "planet shorts mystery",
+  "speed of light shorts",
+  "earth from space shorts",
+  "sun shorts"
+ ],
+ "suggest": [
+  "what if you",
+  "how fast is",
+  "how long would it take to",
+  "space facts",
+  "how big is"
+ ],
+ "reddit_queries": [
+  "space shorts",
+  "space facts",
+  "universe scale"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Sun",
+  "Jupiter",
+  "Voyager 1",
+  "Speed of light",
+  "Neutron star"
+ ],
+ "channel_stats": true
+}
