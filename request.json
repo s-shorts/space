@@ -1,33 +1,35 @@
 {
- "id": "2026-12-15-1441-similar",
+ "id": "2026-12-16-1041-nexus",
  "region": "US",
  "compare_region": "IN",
  "shorts_only": true,
+ "channels": [
+  "@SpaceNexus-x4k"
+ ],
+ "channel_detail_limit": 12,
  "youtube_queries": [
   "space nexus",
-  "space facts shorts",
-  "what if earth shorts",
-  "universe scale shorts",
-  "black hole shorts",
-  "how big is the universe shorts",
-  "if you fell into jupiter shorts",
-  "space story shorts",
-  "planet shorts mystery",
-  "speed of light shorts",
-  "earth from space shorts",
-  "sun shorts"
+  "footprints on the moon",
+  "how long will footprints last on the moon shorts",
+  "last man on the moon daughter initials",
+  "apollo 17 shorts",
+  "astronaut dropped tool bag in space",
+  "what happens if you drop something in space shorts",
+  "space nexus flashlight light never stops",
+  "you are already where the big bang happened",
+  "footprints on the moon hindi"
  ],
  "suggest": [
-  "what if you",
-  "how fast is",
-  "how long would it take to",
-  "space facts",
-  "how big is"
+  "how long will footprints",
+  "footprints on the moon",
+  "what if you drop",
+  "astronaut lost",
+  "last man on the moon"
  ],
  "reddit_queries": [
-  "space shorts",
-  "space facts",
-  "universe scale"
+  "footprints on the moon",
+  "apollo 17 initials",
+  "astronaut tool bag"
  ],
  "trends_geo": [
   "US",
@@ -40,11 +42,11 @@
   "hi"
  ],
  "wiki_articles": [
-  "Sun",
-  "Jupiter",
-  "Voyager 1",
-  "Speed of light",
-  "Neutron star"
+  "Apollo 17",
+  "Eugene Cernan",
+  "Lunar soil",
+  "Space debris",
+  "Moon landing"
  ],
  "channel_stats": true
 }
