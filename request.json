@@ -1,52 +1,25 @@
 {
- "id": "2026-12-16-1041-nexus",
+ "id": "2026-12-16-1041-nexus2",
  "region": "US",
  "compare_region": "IN",
  "shorts_only": true,
- "channels": [
-  "@SpaceNexus-x4k"
- ],
- "channel_detail_limit": 12,
  "youtube_queries": [
-  "space nexus",
-  "footprints on the moon",
-  "how long will footprints last on the moon shorts",
-  "last man on the moon daughter initials",
-  "apollo 17 shorts",
-  "astronaut dropped tool bag in space",
-  "what happens if you drop something in space shorts",
-  "space nexus flashlight light never stops",
-  "you are already where the big bang happened",
-  "footprints on the moon hindi"
+  "If the Universe Loops, We Could See Our Own Galaxy From Behind",
+  "The Night Los Angeles Called 911 About the Milky Way",
+  "You Are Already Where the Big Bang Happened SpaceNexus",
+  "Point a Flashlight at the Sky and Its Light Never Stops",
+  "The Planet Being Eaten Alive by Its Own Star",
+  "gene cernan daughter moon initials",
+  "moon footprints shorts",
+  "secret left on the moon shorts"
  ],
  "suggest": [
-  "how long will footprints",
-  "footprints on the moon",
-  "what if you drop",
-  "astronaut lost",
-  "last man on the moon"
+  "gene cernan",
+  "apollo 17",
+  "moon footprints",
+  "did astronauts leave"
  ],
- "reddit_queries": [
-  "footprints on the moon",
-  "apollo 17 initials",
-  "astronaut tool bag"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Apollo 17",
-  "Eugene Cernan",
-  "Lunar soil",
-  "Space debris",
-  "Moon landing"
- ],
- "channel_stats": true
+ "trends_geo": [],
+ "wiki_top": false,
+ "channel_stats": false
 }
