@@ -1,25 +1,4 @@
-{
- "id": "2026-12-16-1041-nexus2",
- "region": "US",
- "compare_region": "IN",
- "shorts_only": true,
- "youtube_queries": [
-  "If the Universe Loops, We Could See Our Own Galaxy From Behind",
-  "The Night Los Angeles Called 911 About the Milky Way",
-  "You Are Already Where the Big Bang Happened SpaceNexus",
-  "Point a Flashlight at the Sky and Its Light Never Stops",
-  "The Planet Being Eaten Alive by Its Own Star",
-  "gene cernan daughter moon initials",
-  "moon footprints shorts",
-  "secret left on the moon shorts"
- ],
- "suggest": [
-  "gene cernan",
-  "apollo 17",
-  "moon footprints",
-  "did astronauts leave"
- ],
- "trends_geo": [],
- "wiki_top": false,
- "channel_stats": false
-}
+{"id":"2026-12-16-1441-r1","region":"US","compare_region":"IN","shorts_only":true,
+"youtube_queries":["what if space story shorts","space facts shorts new","universe scale shorts","what happens to your body in space shorts","everyday object in space shorts","what if you threw a ball in space","you have never actually touched anything space shorts","space mystery story shorts"],
+"suggest":["what if you","how long would it take to","what happens if you","what if earth","can you see","why is space"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"channel_stats":true,"channels":["SpaceNexus-x4k"],"channel_detail_limit":45}
