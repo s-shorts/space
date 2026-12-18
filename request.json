@@ -1,14 +1,13 @@
 {
-  "id": "2026-12-18-1741-trending",
-  "region": "US",
-  "compare_region": "IN",
-  "youtube_queries": ["space news this week", "winter solstice", "ursid meteor shower", "new discovery universe", "NASA just announced", "asteroid close to earth", "sun news", "earth facts space"],
-  "shorts_only": true,
-  "suggest": ["space news", "why is", "what if the sun", "winter solstice"],
-  "reddit_queries": ["space discovery", "astronomy news", "NASA"],
-  "trends_geo": ["US", "IN", "GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Winter solstice", "Ursids", "Supermoon", "Sun", "Betelgeuse"],
-  "channel_stats": true
+ "id": "2026-12-19-0030-sn-concept",
+ "region": "US", "compare_region": "IN",
+ "youtube_queries": ["in one heartbeat the sun","what happens in one second in space","sun loses mass every second","how far does earth travel in one second","in the blink of an eye earth moves","one second in the universe shorts","you are moving through space while you read this","every breath you take space shorts","how much does the sun lose every second","space nexus"],
+ "shorts_only": true,
+ "suggest": ["how much mass does the sun lose","how far does earth move in one second","how many tons does the sun burn","what happens in one second in the universe","how fast is the solar system moving"],
+ "reddit_queries": ["how much does the sun lose every second","what happens in one second in space"],
+ "trends_geo": ["US","IN","GB"],
+ "wiki_top": true, "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Sun","Solar mass","Mass–energy equivalence","Proton–proton chain"],
+ "channel_stats": true,
+ "channels": ["SpaceNexus-x4k"]
 }
