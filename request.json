@@ -1,7 +1,14 @@
-{"id":"2026-12-18-1105-snx2","region":"US","compare_region":"IN",
-"youtube_queries":["point a flashlight at the sky and its light never stops","you are already where the big bang happened","why is it colder in winter when earth is closer to the sun","earth closest to the sun in january winter shorts","seasons are not caused by distance from the sun","winter solstice shortest day shorts","laser moon retroreflector apollo shorts","throw a ball so it never comes back escape velocity shorts","what if you threw a ball into space","earth closest to sun perihelion january 2027"],
-"suggest":["why is it colder when earth is closer to the sun","is earth closer to the sun in winter","winter solstice 2026","laser to the moon"],
-"reddit_queries":["earth closest to sun in winter myth","laser reflector moon apollo"],
-"trends_geo":["US"],"wiki_top":false,
-"wiki_articles":["Perihelion and aphelion","Lunar Laser Ranging experiment","Winter solstice"],
-"channel_stats":false}
+{
+  "id": "2026-12-18-1741-trending",
+  "region": "US",
+  "compare_region": "IN",
+  "youtube_queries": ["space news this week", "winter solstice", "ursid meteor shower", "new discovery universe", "NASA just announced", "asteroid close to earth", "sun news", "earth facts space"],
+  "shorts_only": true,
+  "suggest": ["space news", "why is", "what if the sun", "winter solstice"],
+  "reddit_queries": ["space discovery", "astronomy news", "NASA"],
+  "trends_geo": ["US", "IN", "GB"],
+  "wiki_top": true,
+  "wiki_top_langs": ["en", "hi"],
+  "wiki_articles": ["Winter solstice", "Ursids", "Supermoon", "Sun", "Betelgeuse"],
+  "channel_stats": true
+}
