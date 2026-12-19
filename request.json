@@ -1,13 +1,7 @@
-{
- "id": "2026-12-19-1445-similar",
- "region": "US", "compare_region": "IN",
- "youtube_queries": ["gps clocks relativity shorts","your phone needs einstein gps","tons of space dust fall on earth every day","cosmic dust on your roof shorts","call a friend on mars delay shorts","what if you texted mars","everyday thing in space shorts","what would happen to you in space shorts","earth from space story shorts","one real thing space shorts 2026","space facts that sound fake shorts","what if earth stopped spinning shorts"],
- "shorts_only": true,
- "suggest": ["does gps need relativity","how much space dust falls on earth","how long does a call to mars take","is gps affected by time dilation","space dust in my house"],
- "reddit_queries": ["gps relativity time dilation","space dust falls on earth every day","delay messages to mars"],
- "trends_geo": ["US","IN","GB"],
- "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Error analysis for the Global Positioning System","Cosmic dust","Micrometeorite","Communications with Mars"],
- "channel_stats": true,
- "channels": ["whatifscienceshow","ultraspaceballs","michaelexplainsshorts","OrbitonOfficial","SpaceNexus-x4k"]
-}
+{"id":"2026-12-19-1741-trending","region":"US","compare_region":"IN",
+"youtube_queries":["voyager 1 shorts","voyager 1 silent","voyager 1 back online","voyager 1 one light day","voyager 1 1981","nasa voyager 1 fixed","voyager 1 message two days","space news shorts"],
+"shorts_only":true,
+"suggest":["voyager 1","is voyager 1","voyager 1 back","voyager 1 light day"],
+"reddit_queries":["voyager 1 silence","voyager 1 back online"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Voyager 1","Voyager program"],"channel_stats":true}
