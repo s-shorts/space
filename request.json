@@ -1,13 +1,13 @@
 {
- "id": "2026-12-19-0030-sn-concept",
+ "id": "2026-12-19-1445-similar",
  "region": "US", "compare_region": "IN",
- "youtube_queries": ["in one heartbeat the sun","what happens in one second in space","sun loses mass every second","how far does earth travel in one second","in the blink of an eye earth moves","one second in the universe shorts","you are moving through space while you read this","every breath you take space shorts","how much does the sun lose every second","space nexus"],
+ "youtube_queries": ["gps clocks relativity shorts","your phone needs einstein gps","tons of space dust fall on earth every day","cosmic dust on your roof shorts","call a friend on mars delay shorts","what if you texted mars","everyday thing in space shorts","what would happen to you in space shorts","earth from space story shorts","one real thing space shorts 2026","space facts that sound fake shorts","what if earth stopped spinning shorts"],
  "shorts_only": true,
- "suggest": ["how much mass does the sun lose","how far does earth move in one second","how many tons does the sun burn","what happens in one second in the universe","how fast is the solar system moving"],
- "reddit_queries": ["how much does the sun lose every second","what happens in one second in space"],
+ "suggest": ["does gps need relativity","how much space dust falls on earth","how long does a call to mars take","is gps affected by time dilation","space dust in my house"],
+ "reddit_queries": ["gps relativity time dilation","space dust falls on earth every day","delay messages to mars"],
  "trends_geo": ["US","IN","GB"],
  "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Sun","Solar mass","Mass–energy equivalence","Proton–proton chain"],
+ "wiki_articles": ["Error analysis for the Global Positioning System","Cosmic dust","Micrometeorite","Communications with Mars"],
  "channel_stats": true,
- "channels": ["SpaceNexus-x4k"]
+ "channels": ["whatifscienceshow","ultraspaceballs","michaelexplainsshorts","OrbitonOfficial","SpaceNexus-x4k"]
 }
