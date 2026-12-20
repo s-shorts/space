@@ -1,34 +1,12 @@
 {
- "id": "2026-12-20-1125-nexus4",
- "region": "US",
- "compare_region": "IN",
+ "id": "2026-12-20-1445-similar",
+ "region": "US", "compare_region": "IN",
+ "youtube_queries": ["space without a suit shorts","born in space shorts","5 seconds on triton","why can't you walk on saturn","what if you fell into the sun shorts","what happens to your body in space shorts","sleeping in space shorts","what if you stood on neptune","what if the moon was gone shorts","how long could you survive on mars without suit","what would you see at the edge of the universe shorts","if you could walk on the sun shorts"],
  "shorts_only": true,
- "youtube_queries": [
-  "the water you drink is older than the sun",
-  "glass of water older than the sun",
-  "water older than the solar system",
-  "hydrogen in your body from the big bang",
-  "a glass of water how many molecules",
-  "water on earth came from space",
-  "how old is the water you drink",
-  "every drop of water you drink is billions of years old"
- ],
- "suggest": [
-  "how old is the water you drink",
-  "is water older than the sun",
-  "the water you drink",
-  "water older than the earth"
- ],
- "reddit_queries": [
-  "water older than the sun"
- ],
- "trends_geo": [
-  "US"
- ],
- "wiki_top": false,
- "wiki_articles": [
-  "Origin of water on Earth",
-  "Water"
- ],
- "channel_stats": false
+ "suggest": ["what happens if you","what would happen if you go to space","if you fell into","space without a suit","born in space","what if you stood on"],
+ "reddit_queries": ["what would happen to a human in space","born in space"],
+ "trends_geo": ["US","IN","GB"],
+ "wiki_top": true, "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Space suit","Outer space","Triton (moon)","Saturn"],
+ "channel_stats": true
 }
