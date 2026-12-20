@@ -1,50 +1,38 @@
 {
- "id": "2026-12-20-1041-nexus",
+ "id": "2026-12-20-1100-nexus2",
  "region": "US",
  "compare_region": "IN",
  "shorts_only": true,
  "youtube_queries": [
-  "the ground under you rises 30 cm moon",
-  "earth tides ground moves up and down",
-  "atoms in your breath made in stars",
-  "every breath you take stardust",
-  "moon pulling on you",
-  "you are taller at night gravity moon",
-  "how many atoms in one breath",
-  "the oxygen you breathe was made in a star",
-  "space nexus shorts",
-  "if you stand on the ground moon lifts earth"
+  "how long would sound take to reach the sun",
+  "sound from the sun would take 14 years",
+  "if you shout in space",
+  "if sound could travel in space how long to reach the moon",
+  "clap your hands in space",
+  "drive a car to space how long",
+  "how long to fall to earth from the moon",
+  "scream into space sound never stops"
  ],
  "suggest": [
-  "the moon pulls on you",
-  "earth tides",
-  "atoms in a breath",
-  "oxygen made in stars",
-  "is the moon pulling you"
+  "how long would it take sound to reach the sun",
+  "can you hear the sun",
+  "sound in space",
+  "how long would it take to drive to space"
  ],
  "reddit_queries": [
-  "earth tides ground rises",
-  "breath atoms stars",
-  "moon gravity on humans"
+  "sound travel sun years",
+  "scream in space"
  ],
  "trends_geo": [
   "US",
   "IN",
   "GB"
  ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
+ "wiki_top": false,
  "wiki_articles": [
-  "Earth tide",
-  "Stellar nucleosynthesis",
-  "Tidal acceleration",
-  "Oxygen"
+  "Speed of sound",
+  "Sound",
+  "Sun"
  ],
- "channel_stats": true,
- "channels": [
-  "SpaceNexus-x4k"
- ]
+ "channel_stats": false
 }
