@@ -1,12 +1,12 @@
 {
- "id": "2026-12-20-1445-similar",
+ "id": "2026-12-20-1741-trending",
  "region": "US", "compare_region": "IN",
- "youtube_queries": ["space without a suit shorts","born in space shorts","5 seconds on triton","why can't you walk on saturn","what if you fell into the sun shorts","what happens to your body in space shorts","sleeping in space shorts","what if you stood on neptune","what if the moon was gone shorts","how long could you survive on mars without suit","what would you see at the edge of the universe shorts","if you could walk on the sun shorts"],
+ "youtube_queries": ["record black hole pair shorts","two supermassive black holes shorts","ursid meteor shower","winter solstice shortest day shorts","christmas supermoon 2026","closest black hole to earth","biggest discovery 2026 space","t coronae borealis nova","asteroid close to earth this week shorts","webb telescope new discovery shorts","pleiades moon occultation","solar storm tonight shorts"],
  "shorts_only": true,
- "suggest": ["what happens if you","what would happen if you go to space","if you fell into","space without a suit","born in space","what if you stood on"],
- "reddit_queries": ["what would happen to a human in space","born in space"],
+ "suggest": ["black holes colliding","ursid meteor shower","shortest day of the year","supermoon christmas","two black holes"],
+ "reddit_queries": ["supermassive black hole pair record","ursid meteor shower","winter solstice"],
  "trends_geo": ["US","IN","GB"],
  "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Space suit","Outer space","Triton (moon)","Saturn"],
+ "wiki_articles": ["Ursids","Winter solstice","Supermassive black hole","Binary black hole"],
  "channel_stats": true
 }
