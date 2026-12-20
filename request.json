@@ -1,7 +1,50 @@
-{"id":"2026-12-19-1741-trending","region":"US","compare_region":"IN",
-"youtube_queries":["voyager 1 shorts","voyager 1 silent","voyager 1 back online","voyager 1 one light day","voyager 1 1981","nasa voyager 1 fixed","voyager 1 message two days","space news shorts"],
-"shorts_only":true,
-"suggest":["voyager 1","is voyager 1","voyager 1 back","voyager 1 light day"],
-"reddit_queries":["voyager 1 silence","voyager 1 back online"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Voyager 1","Voyager program"],"channel_stats":true}
+{
+ "id": "2026-12-20-1041-nexus",
+ "region": "US",
+ "compare_region": "IN",
+ "shorts_only": true,
+ "youtube_queries": [
+  "the ground under you rises 30 cm moon",
+  "earth tides ground moves up and down",
+  "atoms in your breath made in stars",
+  "every breath you take stardust",
+  "moon pulling on you",
+  "you are taller at night gravity moon",
+  "how many atoms in one breath",
+  "the oxygen you breathe was made in a star",
+  "space nexus shorts",
+  "if you stand on the ground moon lifts earth"
+ ],
+ "suggest": [
+  "the moon pulls on you",
+  "earth tides",
+  "atoms in a breath",
+  "oxygen made in stars",
+  "is the moon pulling you"
+ ],
+ "reddit_queries": [
+  "earth tides ground rises",
+  "breath atoms stars",
+  "moon gravity on humans"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Earth tide",
+  "Stellar nucleosynthesis",
+  "Tidal acceleration",
+  "Oxygen"
+ ],
+ "channel_stats": true,
+ "channels": [
+  "SpaceNexus-x4k"
+ ]
+}
