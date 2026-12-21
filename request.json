@@ -1,13 +1,13 @@
 {
- "id": "2026-12-21-1041-spacenexus",
+ "id": "2026-12-21-1445-similar",
  "region": "US", "compare_region": "IN",
- "channels": ["SpaceNexus-x4k"], "channel_detail_limit": 12,
- "youtube_queries": ["phobos falling into mars","mars moon phobos shorts","moon rises in the west mars","big bang light hitting you shorts","tv static big bang","star eating a planet shorts","if you stood on mars","mars will have rings","what would you see on another planet sky","your atoms came from a star shorts"],
+ "channels": ["SpaceNexus-x4k","michaelexplainsshorts","OrbitonOfficial","spaceflightpedia"], "channel_detail_limit": 8,
+ "youtube_queries": ["astronauts see flashes of light eyes closed","your head is older than your feet","what happens if you close your eyes in space","space story shorts","what if you shorts space","cosmic rays going through your body","candle flame in space","what happens if you open a soda in space","time runs faster at your head than feet","space facts that feel illegal to know"],
  "shorts_only": true,
- "suggest": ["phobos","mars moon","will mars have rings","if you stood on mars","big bang light"],
- "reddit_queries": ["phobos","mars rings phobos","cosmic microwave background tv static"],
+ "suggest": ["astronauts see flashes","your head is older than","cosmic rays","in space your","what happens if you in space"],
+ "reddit_queries": ["astronauts see flashes eyes closed","head older than feet relativity","cosmic ray visual phenomena"],
  "trends_geo": ["US","IN","GB"],
  "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Phobos (moon)","Cosmic microwave background","Moons of Mars"],
+ "wiki_articles": ["Cosmic ray visual phenomena","Cosmic ray","Gravitational time dilation"],
  "channel_stats": true
 }
