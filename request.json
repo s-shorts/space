@@ -1,1 +1,12 @@
-{"id": "2026-12-21-1500-similar-b", "region": "US", "channels": ["AstroKobi", "cosmiclens-en"], "channel_detail_limit": 6, "youtube_queries": ["why do astronauts see flashes of light", "your head is older than your feet", "what happens if you in space shorts", "space story shorts", "cosmic rays shorts"], "shorts_only": true, "suggest": ["why do astronauts see"], "reddit_queries": [], "trends_geo": ["US", "IN", "GB"], "wiki_top": false, "wiki_top_langs": ["en", "hi"], "wiki_articles": ["Cosmic ray visual phenomena", "Cosmic ray", "Gravitational time dilation"], "channel_stats": false}
+{
+ "id": "2026-12-21-1741-trending",
+ "region": "US", "compare_region": "IN",
+ "shorts_only": true,
+ "youtube_queries": ["first exomoon discovered","moon bigger than earth","james webb exomoon","starship flight 16","asteroid close flyby december 2026","asteroid passing closer than the moon","space news today","cold moon christmas supermoon","roman telescope planet","voyager 1 update","solar storm today","SOHO ufo"],
+ "suggest": ["exomoon","asteroid flyby","starship flight","webb telescope found","moon bigger than","solar storm"],
+ "reddit_queries": ["exomoon","asteroid flyby","starship flight 16"],
+ "trends_geo": ["US","IN","GB"],
+ "wiki_top": true, "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Exomoon","SpaceX Starship","James Webb Space Telescope","Geomagnetic storm"],
+ "channel_stats": true
+}
