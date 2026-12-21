@@ -1,13 +1,1 @@
-{
- "id": "2026-12-21-1445-similar",
- "region": "US", "compare_region": "IN",
- "channels": ["SpaceNexus-x4k","michaelexplainsshorts","OrbitonOfficial","spaceflightpedia"], "channel_detail_limit": 8,
- "youtube_queries": ["astronauts see flashes of light eyes closed","your head is older than your feet","what happens if you close your eyes in space","space story shorts","what if you shorts space","cosmic rays going through your body","candle flame in space","what happens if you open a soda in space","time runs faster at your head than feet","space facts that feel illegal to know"],
- "shorts_only": true,
- "suggest": ["astronauts see flashes","your head is older than","cosmic rays","in space your","what happens if you in space"],
- "reddit_queries": ["astronauts see flashes eyes closed","head older than feet relativity","cosmic ray visual phenomena"],
- "trends_geo": ["US","IN","GB"],
- "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Cosmic ray visual phenomena","Cosmic ray","Gravitational time dilation"],
- "channel_stats": true
-}
+{"id": "2026-12-21-1500-similar-b", "region": "US", "channels": ["AstroKobi", "cosmiclens-en"], "channel_detail_limit": 6, "youtube_queries": ["why do astronauts see flashes of light", "your head is older than your feet", "what happens if you in space shorts", "space story shorts", "cosmic rays shorts"], "shorts_only": true, "suggest": ["why do astronauts see"], "reddit_queries": [], "trends_geo": ["US", "IN", "GB"], "wiki_top": false, "wiki_top_langs": ["en", "hi"], "wiki_articles": ["Cosmic ray visual phenomena", "Cosmic ray", "Gravitational time dilation"], "channel_stats": false}
