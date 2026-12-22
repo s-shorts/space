@@ -1,14 +1,12 @@
 {
-  "id": "2026-12-22-1450-similar",
+  "id": "2026-12-22-1510-similar-b",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["your head is older than your feet", "born in space", "never reach the edge of the universe", "astronaut body in space shorts", "what happens to you in space shorts", "everyday action in space shorts", "time dilation you shorts", "stars you see are already dead shorts", "space facts that sound fake", "what if you stood on the moon shorts"],
+  "youtube_queries": ["astronauts grow taller in space", "scott kelly taller in space", "taller in space spine", "astronauts lose height back pain space", "what happens if you throw up in space", "take off your socks in space", "can you cry in space tears", "shave in space", "your heart in space shape", "astronaut gets taller shorts", "astronaut face puffy chicken legs space", "space makes you taller"],
   "shorts_only": true,
-  "suggest": ["astronauts", "what happens if you", "can you see", "how fast are you", "earth from space"],
-  "reddit_queries": ["astronaut weird fact", "space fact mind blown", "how do astronauts"],
-  "trends_geo": ["US","IN","GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Time dilation","Space adaptation syndrome","Observable universe","Zero-g","Spaceflight osteopenia"],
+  "suggest": ["astronauts get taller", "do astronauts grow taller in space", "how much taller in space", "scott kelly"],
+  "reddit_queries": ["astronauts taller in space", "space makes you taller"],
+  "trends_geo": ["US"],
+  "wiki_articles": ["Scott Kelly","Spaceflight osteopenia","Soyuz"],
   "channel_stats": true
 }
