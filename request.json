@@ -1,12 +1,8 @@
-{
-  "id": "2026-12-22-1510-similar-b",
-  "region": "US",
-  "compare_region": "IN",
-  "youtube_queries": ["astronauts grow taller in space", "scott kelly taller in space", "taller in space spine", "astronauts lose height back pain space", "what happens if you throw up in space", "take off your socks in space", "can you cry in space tears", "shave in space", "your heart in space shape", "astronaut gets taller shorts", "astronaut face puffy chicken legs space", "space makes you taller"],
-  "shorts_only": true,
-  "suggest": ["astronauts get taller", "do astronauts grow taller in space", "how much taller in space", "scott kelly"],
-  "reddit_queries": ["astronauts taller in space", "space makes you taller"],
-  "trends_geo": ["US"],
-  "wiki_articles": ["Scott Kelly","Spaceflight osteopenia","Soyuz"],
-  "channel_stats": true
-}
+{"id":"2026-12-22-1745-trending","region":"US","compare_region":"IN",
+"youtube_queries":["ursid meteor shower","meteor shower tonight","asteroid close approach","nasa discovery this week","comet december 2026","black hole discovery","james webb new discovery","christmas star","space news today","earth rotation fastest day"],
+"shorts_only":true,
+"suggest":["ursid meteor","meteor shower tonight","asteroid hit earth","nasa just","comet","solar storm","webb telescope","is the earth"],
+"reddit_queries":["meteor shower","asteroid","nasa","astronomy discovery"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Ursids","Comet","Asteroid","Solar flare","Geomagnetic storm","3I/ATLAS"],
+"channel_stats":true}
