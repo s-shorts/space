@@ -1,7 +1,14 @@
-{"id":"2026-12-22-1045-nexus","region":"US","compare_region":"IN","channels":["SpaceNexus-x4k"],
-"youtube_queries":["space nexus shorts","you breathe atoms shorts","fermi bubbles shorts","radio signals leaving earth shorts","what if you threw a ball in space","how far does your voice go space","earth moves through space shorts you","sunlight takes years shorts","everyday action space number shorts","tallest thing in the universe shorts"],
-"shorts_only":true,
-"suggest":["fermi bubbles","does light ever stop","how far do radio signals travel","atoms in your breath","how fast are you moving right now"],
-"reddit_queries":["space fact mind blowing","universe scale"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Fermi Bubbles","Local Bubble","Heliosphere"],"channel_stats":true}
+{
+  "id": "2026-12-22-1450-similar",
+  "region": "US",
+  "compare_region": "IN",
+  "youtube_queries": ["your head is older than your feet", "born in space", "never reach the edge of the universe", "astronaut body in space shorts", "what happens to you in space shorts", "everyday action in space shorts", "time dilation you shorts", "stars you see are already dead shorts", "space facts that sound fake", "what if you stood on the moon shorts"],
+  "shorts_only": true,
+  "suggest": ["astronauts", "what happens if you", "can you see", "how fast are you", "earth from space"],
+  "reddit_queries": ["astronaut weird fact", "space fact mind blown", "how do astronauts"],
+  "trends_geo": ["US","IN","GB"],
+  "wiki_top": true,
+  "wiki_top_langs": ["en","hi"],
+  "wiki_articles": ["Time dilation","Space adaptation syndrome","Observable universe","Zero-g","Spaceflight osteopenia"],
+  "channel_stats": true
+}
