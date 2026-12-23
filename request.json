@@ -1,8 +1,51 @@
-{"id":"2026-12-22-1745-trending","region":"US","compare_region":"IN",
-"youtube_queries":["ursid meteor shower","meteor shower tonight","asteroid close approach","nasa discovery this week","comet december 2026","black hole discovery","james webb new discovery","christmas star","space news today","earth rotation fastest day"],
-"shorts_only":true,
-"suggest":["ursid meteor","meteor shower tonight","asteroid hit earth","nasa just","comet","solar storm","webb telescope","is the earth"],
-"reddit_queries":["meteor shower","asteroid","nasa","astronomy discovery"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Ursids","Comet","Asteroid","Solar flare","Geomagnetic storm","3I/ATLAS"],
-"channel_stats":true}
+{
+ "id": "2026-12-23-1045-nexus",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "sound of the sun shorts",
+  "fly a plane to the sun",
+  "scream in space sun sound",
+  "how long to drive to the sun",
+  "sunlight 100000 years old",
+  "space shorts story",
+  "what if you could hear the sun",
+  "if you walked to the moon",
+  "earth speed shorts you",
+  "light from the sun is old",
+  "christmas space facts",
+  "hottest thing you touch space"
+ ],
+ "shorts_only": true,
+ "suggest": [
+  "sound of the sun",
+  "how long would it take to fly to the sun",
+  "can you hear the sun",
+  "sunlight is thousands of years old",
+  "if sound could travel in space"
+ ],
+ "reddit_queries": [
+  "sound travel sun space",
+  "photon sun core",
+  "space shorts viral"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Sun",
+  "Solar core",
+  "Speed of sound",
+  "Christmas",
+  "Geminids",
+  "Ursids"
+ ],
+ "channel_stats": true
+}
