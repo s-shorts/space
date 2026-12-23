@@ -1,51 +1,21 @@
 {
- "id": "2026-12-23-1045-nexus",
+ "id": "2026-12-23-1055-nexus2",
+ "channels": [
+  "SpaceNexus-x4k"
+ ],
  "region": "US",
- "compare_region": "IN",
  "youtube_queries": [
-  "sound of the sun shorts",
-  "fly a plane to the sun",
-  "scream in space sun sound",
-  "how long to drive to the sun",
-  "sunlight 100000 years old",
-  "space shorts story",
-  "what if you could hear the sun",
-  "if you walked to the moon",
-  "earth speed shorts you",
-  "light from the sun is old",
-  "christmas space facts",
-  "hottest thing you touch space"
+  "space nexus",
+  "spacenexus shorts",
+  "if sound could travel in space",
+  "clap in space",
+  "how far would a clap travel",
+  "sound of the sun nasa soho 42000"
  ],
  "shorts_only": true,
  "suggest": [
-  "sound of the sun",
-  "how long would it take to fly to the sun",
-  "can you hear the sun",
-  "sunlight is thousands of years old",
-  "if sound could travel in space"
+  "can you hear the sun in space",
+  "how long for sound to reach the moon"
  ],
- "reddit_queries": [
-  "sound travel sun space",
-  "photon sun core",
-  "space shorts viral"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Sun",
-  "Solar core",
-  "Speed of sound",
-  "Christmas",
-  "Geminids",
-  "Ursids"
- ],
- "channel_stats": true
+ "channel_stats": false
 }
