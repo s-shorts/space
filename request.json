@@ -1,21 +1,8 @@
-{
- "id": "2026-12-23-1055-nexus2",
- "channels": [
-  "SpaceNexus-x4k"
- ],
- "region": "US",
- "youtube_queries": [
-  "space nexus",
-  "spacenexus shorts",
-  "if sound could travel in space",
-  "clap in space",
-  "how far would a clap travel",
-  "sound of the sun nasa soho 42000"
- ],
- "shorts_only": true,
- "suggest": [
-  "can you hear the sun in space",
-  "how long for sound to reach the moon"
- ],
- "channel_stats": false
-}
+{"id":"2026-12-23-1450-similar","region":"US","compare_region":"IN",
+"youtube_queries":["candle flame in space","what happens if you cry in space","astronaut hair in space","boil water in space","what happens if you take off your socks in space","astronauts taste food space","footprints on the moon last","space facts shorts","astronaut body shorts","you in space shorts","earth from space shorts story","what if you fell asleep"],
+"shorts_only":true,
+"suggest":["astronauts can't","what happens if you in space","can you in space","astronaut every day"],
+"reddit_queries":["astronauts weird things in space","space facts that sound fake","astronaut ISS everyday"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Space adaptation syndrome","Weightlessness","Candle","Footprints on the Moon"],
+"channel_stats":true,"channels":["SpaceNexus-x4k"]}
