@@ -1,9 +1,7 @@
-{
-  "id": "2026-12-24-1510-similar-b",
-  "region": "US",
-  "shorts_only": true,
-  "youtube_queries": ["how fast would santa have to travel","santa claus physics","norad tracks santa","santa sleigh speed of light","christmas science shorts","reindeer space science","astronauts carried out after landing","what if earth stopped spinning for one second"],
-  "suggest": ["how fast would santa","santa claus speed","christmas in space"],
-  "trends_geo": ["US"],
-  "wiki_articles": ["NORAD Tracks Santa","Santa Claus","Time zone"]
-}
+{"id":"2026-12-24-1745-trending","region":"US","compare_region":"IN",
+"youtube_queries":["starship double catch","starship ship catch","starship caught tower","starship flight 16","starship reentry heat shield","spacex catches rocket","rocket caught by chopsticks","starship landing"],
+"shorts_only":true,
+"suggest":["starship double","starship flight 16","starship catch","starship heat shield"],
+"reddit_queries":["starship double catch","starship flight 16"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["SpaceX Starship","Super Heavy","Starbase, Texas"],"channel_stats":true}
