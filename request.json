@@ -1,14 +1,15 @@
 {
-  "id": "2026-12-23-1750-trending",
+  "id": "2026-12-24-1045-nexus",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["asteroid close approach", "december 2026 space news", "comet 2026", "NASA new discovery", "Artemis", "solar storm aurora", "Christmas eve full moon", "black hole discovery", "Mars news", "James Webb new image"],
+  "youtube_queries": ["fall through a hole through the earth", "what if you jumped into a tunnel through earth", "if the moon stopped orbiting", "caesar last breath atoms", "time passes faster at your head", "lightning hotter than the sun", "earth day getting longer", "if you fell into the sun how long", "spaceXnexus shorts", "space facts you didnt know christmas"],
   "shorts_only": true,
-  "suggest": ["nasa", "asteroid", "solar flare", "comet", "space news today", "full moon"],
-  "reddit_queries": ["space news", "NASA", "asteroid", "astronomy"],
+  "suggest": ["hole through the earth", "if the moon fell", "how hot is lightning", "can you breathe the same air", "how fast would you fall through earth"],
+  "reddit_queries": ["tunnel through the earth", "space facts"],
   "trends_geo": ["US","IN","GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Cold Moon","Asteroid","Aurora","Artemis II","Solar storm"],
-  "channel_stats": true
+  "wiki_articles": ["Gravity train","Lightning","Day length","Geminids","Ursids"],
+  "channel_stats": true,
+  "channels": ["SpaceNexus-x4k"]
 }
