@@ -1,15 +1,14 @@
 {
-  "id": "2026-12-24-1045-nexus",
+  "id": "2026-12-24-1450-similar",
   "region": "US",
   "compare_region": "IN",
-  "youtube_queries": ["fall through a hole through the earth", "what if you jumped into a tunnel through earth", "if the moon stopped orbiting", "caesar last breath atoms", "time passes faster at your head", "lightning hotter than the sun", "earth day getting longer", "if you fell into the sun how long", "spaceXnexus shorts", "space facts you didnt know christmas"],
   "shorts_only": true,
-  "suggest": ["hole through the earth", "if the moon fell", "how hot is lightning", "can you breathe the same air", "how fast would you fall through earth"],
-  "reddit_queries": ["tunnel through the earth", "space facts"],
+  "youtube_queries": ["astronaut socks space","astronauts can't walk after landing","face puffy in space astronauts","heart shape space astronauts","what if you fell into the sun","astronaut sneeze in space","space shorts what happens to your body","can you cry in space","astronaut hair space shorts","moon landing shorts","christmas in space astronauts","what if earth stopped spinning"],
+  "suggest": ["astronauts can't","what happens if you in space","can you in space","what if the moon"],
+  "reddit_queries": ["astronaut weird fact","space body fact"],
   "trends_geo": ["US","IN","GB"],
   "wiki_top": true,
   "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Gravity train","Lightning","Day length","Geminids","Ursids"],
-  "channel_stats": true,
-  "channels": ["SpaceNexus-x4k"]
+  "wiki_articles": ["Space adaptation syndrome","Spaceflight osteopenia","Astronaut","Christmas in space"],
+  "channel_stats": true
 }
