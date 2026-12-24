@@ -1,14 +1,9 @@
 {
-  "id": "2026-12-24-1450-similar",
+  "id": "2026-12-24-1510-similar-b",
   "region": "US",
-  "compare_region": "IN",
   "shorts_only": true,
-  "youtube_queries": ["astronaut socks space","astronauts can't walk after landing","face puffy in space astronauts","heart shape space astronauts","what if you fell into the sun","astronaut sneeze in space","space shorts what happens to your body","can you cry in space","astronaut hair space shorts","moon landing shorts","christmas in space astronauts","what if earth stopped spinning"],
-  "suggest": ["astronauts can't","what happens if you in space","can you in space","what if the moon"],
-  "reddit_queries": ["astronaut weird fact","space body fact"],
-  "trends_geo": ["US","IN","GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Space adaptation syndrome","Spaceflight osteopenia","Astronaut","Christmas in space"],
-  "channel_stats": true
+  "youtube_queries": ["how fast would santa have to travel","santa claus physics","norad tracks santa","santa sleigh speed of light","christmas science shorts","reindeer space science","astronauts carried out after landing","what if earth stopped spinning for one second"],
+  "suggest": ["how fast would santa","santa claus speed","christmas in space"],
+  "trends_geo": ["US"],
+  "wiki_articles": ["NORAD Tracks Santa","Santa Claus","Time zone"]
 }
