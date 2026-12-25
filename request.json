@@ -1,7 +1,50 @@
-{"id":"2026-12-24-1745-trending","region":"US","compare_region":"IN",
-"youtube_queries":["starship double catch","starship ship catch","starship caught tower","starship flight 16","starship reentry heat shield","spacex catches rocket","rocket caught by chopsticks","starship landing"],
-"shorts_only":true,
-"suggest":["starship double","starship flight 16","starship catch","starship heat shield"],
-"reddit_queries":["starship double catch","starship flight 16"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["SpaceX Starship","Super Heavy","Starbase, Texas"],"channel_stats":true}
+{
+ "id": "2026-12-25-1050-spacenexus",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "space nexus shorts",
+  "spacenexus",
+  "you are already in space",
+  "if you fell into the sun",
+  "speed of light you never",
+  "how far does a bullet go in space",
+  "earth moving through space you",
+  "if the moon disappeared",
+  "universe scale you shorts",
+  "light from the sun right now",
+  "time dilation you",
+  "what if you fell through the earth"
+ ],
+ "shorts_only": true,
+ "suggest": [
+  "if you point a flashlight",
+  "what if you fall into",
+  "how fast are you moving",
+  "if the sun disappeared",
+  "space nexus"
+ ],
+ "reddit_queries": [
+  "shower thought space scale",
+  "ELI5 universe light travel",
+  "what if earth stopped"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Observable universe",
+  "Light-year",
+  "Voyager 1",
+  "Sun",
+  "Event horizon"
+ ],
+ "channel_stats": true
+}
