@@ -1,50 +1,39 @@
 {
- "id": "2026-12-25-1050-spacenexus",
+ "id": "2026-12-25-1130-nexus-b",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "space nexus shorts",
-  "spacenexus",
-  "you are already in space",
-  "if you fell into the sun",
-  "speed of light you never",
-  "how far does a bullet go in space",
-  "earth moving through space you",
-  "if the moon disappeared",
-  "universe scale you shorts",
-  "light from the sun right now",
-  "time dilation you",
-  "what if you fell through the earth"
+  "why do astronauts float",
+  "astronauts are not weightless gravity at the space station",
+  "gravity on the iss is 90 percent",
+  "how much would you weigh in space",
+  "weight at the space station",
+  "orbit is falling around the earth",
+  "newton's cannonball orbit",
+  "why doesn't the iss fall down",
+  "andromeda galaxy size in the night sky",
+  "solar energy hitting earth in one hour"
  ],
  "shorts_only": true,
  "suggest": [
-  "if you point a flashlight",
-  "what if you fall into",
-  "how fast are you moving",
-  "if the sun disappeared",
-  "space nexus"
+  "why do astronauts float",
+  "is there gravity on the iss",
+  "why doesn't the iss fall",
+  "how much gravity at the space station"
  ],
  "reddit_queries": [
-  "shower thought space scale",
-  "ELI5 universe light travel",
-  "what if earth stopped"
+  "astronauts float gravity iss 90%",
+  "why doesn't the ISS fall"
  ],
  "trends_geo": [
-  "US",
-  "IN",
-  "GB"
+  "US"
  ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
+ "wiki_top": false,
  "wiki_articles": [
-  "Observable universe",
-  "Light-year",
-  "Voyager 1",
-  "Sun",
-  "Event horizon"
+  "International Space Station",
+  "Weightlessness",
+  "Orbit",
+  "Free fall"
  ],
- "channel_stats": true
+ "channel_stats": false
 }
