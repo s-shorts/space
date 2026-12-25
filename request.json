@@ -1,39 +1,54 @@
 {
- "id": "2026-12-25-1130-nexus-b",
+ "id": "2026-12-25-1745-trending",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "why do astronauts float",
-  "astronauts are not weightless gravity at the space station",
-  "gravity on the iss is 90 percent",
-  "how much would you weigh in space",
-  "weight at the space station",
-  "orbit is falling around the earth",
-  "newton's cannonball orbit",
-  "why doesn't the iss fall down",
-  "andromeda galaxy size in the night sky",
-  "solar energy hitting earth in one hour"
+  "quadrantids meteor shower",
+  "space news this week",
+  "nasa discovery",
+  "astronomers discover",
+  "comet tonight",
+  "james webb new image",
+  "black hole discovery",
+  "earth science new study",
+  "asteroid close approach",
+  "sun solar flare",
+  "starship",
+  "moon news"
  ],
  "shorts_only": true,
  "suggest": [
-  "why do astronauts float",
-  "is there gravity on the iss",
-  "why doesn't the iss fall",
-  "how much gravity at the space station"
+  "quadrantid",
+  "nasa just",
+  "scientists found",
+  "asteroid will",
+  "solar storm",
+  "new planet",
+  "webb telescope",
+  "moon"
  ],
  "reddit_queries": [
-  "astronauts float gravity iss 90%",
-  "why doesn't the ISS fall"
+  "space discovery",
+  "astronomy news",
+  "nasa",
+  "meteor shower"
  ],
  "trends_geo": [
-  "US"
+  "US",
+  "IN",
+  "GB"
  ],
- "wiki_top": false,
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
  "wiki_articles": [
-  "International Space Station",
-  "Weightlessness",
-  "Orbit",
-  "Free fall"
+  "Quadrantids",
+  "Geminids",
+  "Solar flare",
+  "James Webb Space Telescope",
+  "Artemis program"
  ],
- "channel_stats": false
+ "channel_stats": true
 }
