@@ -1,15 +1,51 @@
 {
-  "id": "2026-12-26-1045-nexus",
-  "region": "US",
-  "compare_region": "IN",
-  "channels": ["SpaceNexus-x4k"],
-  "youtube_queries": ["space nexus shorts", "if you walked to the sun", "hold your breath in space", "how long would you survive on venus", "you are falling toward the sun", "if earth stopped for one second", "lightning on earth from space", "how fast is the sun moving you"],
-  "shorts_only": true,
-  "suggest": ["what happens if you", "how long would it take to walk to", "can you survive on", "what would happen if you fell into"],
-  "reddit_queries": ["space fact blew my mind", "what if you fell into the sun", "shower thought space", "how big is the sun compared"],
-  "trends_geo": ["US","IN","GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Sun","Venus","Kármán line","Neutron star","Terminal velocity"],
-  "channel_stats": true
+ "id": "2026-12-26-1450-similar",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "soda in space",
+  "burp in space",
+  "astronauts can't walk after landing",
+  "sneeze in space",
+  "drink coffee in space",
+  "bubble in space",
+  "fart in space astronaut",
+  "astronaut feel gravity return",
+  "what happens if you shake a bottle in space",
+  "pizza in space",
+  "astronaut eat in space shorts",
+  "hiccup in space"
+ ],
+ "shorts_only": true,
+ "suggest": [
+  "astronauts can",
+  "why astronauts can't",
+  "in space you can't",
+  "can you burp in space",
+  "soda in space",
+  "what happens if you"
+ ],
+ "reddit_queries": [
+  "astronaut soda space",
+  "burp in space",
+  "astronauts after landing walk"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Space Station",
+  "Weightlessness",
+  "Space adaptation syndrome",
+  "Coca-Cola",
+  "Space food"
+ ],
+ "channel_stats": true
 }
