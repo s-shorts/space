@@ -1,34 +1,32 @@
 {
- "id": "2026-12-26-1450-similar",
+ "id": "2026-12-26-1800-trending",
  "region": "US",
  "compare_region": "IN",
- "youtube_queries": [
-  "soda in space",
-  "burp in space",
-  "astronauts can't walk after landing",
-  "sneeze in space",
-  "drink coffee in space",
-  "bubble in space",
-  "fart in space astronaut",
-  "astronaut feel gravity return",
-  "what happens if you shake a bottle in space",
-  "pizza in space",
-  "astronaut eat in space shorts",
-  "hiccup in space"
- ],
  "shorts_only": true,
+ "youtube_queries": [
+  "planet nine",
+  "planet nine AI discovery",
+  "curiosity rover milestone",
+  "IM1 meteorite interstellar",
+  "signal from star 11.5 light years",
+  "quadrantids 2027",
+  "hubble reentry",
+  "roman space telescope first images",
+  "starship catch upper stage",
+  "comet december 2026"
+ ],
  "suggest": [
-  "astronauts can",
-  "why astronauts can't",
-  "in space you can't",
-  "can you burp in space",
-  "soda in space",
-  "what happens if you"
+  "planet nine",
+  "curiosity rover",
+  "interstellar meteorite",
+  "quadrantid meteor shower",
+  "space news today"
  ],
  "reddit_queries": [
-  "astronaut soda space",
-  "burp in space",
-  "astronauts after landing walk"
+  "planet nine",
+  "curiosity rover",
+  "IM1 meteor",
+  "space news"
  ],
  "trends_geo": [
   "US",
@@ -41,11 +39,12 @@
   "hi"
  ],
  "wiki_articles": [
-  "Space Station",
-  "Weightlessness",
-  "Space adaptation syndrome",
-  "Coca-Cola",
-  "Space food"
+  "Planet Nine",
+  "Curiosity (rover)",
+  "CNEOS 2014-01-08",
+  "Quadrantids",
+  "YZ Ceti",
+  "Hubble Space Telescope"
  ],
  "channel_stats": true
 }
