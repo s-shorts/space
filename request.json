@@ -1,54 +1,15 @@
 {
- "id": "2026-12-25-1745-trending",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": [
-  "quadrantids meteor shower",
-  "space news this week",
-  "nasa discovery",
-  "astronomers discover",
-  "comet tonight",
-  "james webb new image",
-  "black hole discovery",
-  "earth science new study",
-  "asteroid close approach",
-  "sun solar flare",
-  "starship",
-  "moon news"
- ],
- "shorts_only": true,
- "suggest": [
-  "quadrantid",
-  "nasa just",
-  "scientists found",
-  "asteroid will",
-  "solar storm",
-  "new planet",
-  "webb telescope",
-  "moon"
- ],
- "reddit_queries": [
-  "space discovery",
-  "astronomy news",
-  "nasa",
-  "meteor shower"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Quadrantids",
-  "Geminids",
-  "Solar flare",
-  "James Webb Space Telescope",
-  "Artemis program"
- ],
- "channel_stats": true
+  "id": "2026-12-26-1045-nexus",
+  "region": "US",
+  "compare_region": "IN",
+  "channels": ["SpaceNexus-x4k"],
+  "youtube_queries": ["space nexus shorts", "if you walked to the sun", "hold your breath in space", "how long would you survive on venus", "you are falling toward the sun", "if earth stopped for one second", "lightning on earth from space", "how fast is the sun moving you"],
+  "shorts_only": true,
+  "suggest": ["what happens if you", "how long would it take to walk to", "can you survive on", "what would happen if you fell into"],
+  "reddit_queries": ["space fact blew my mind", "what if you fell into the sun", "shower thought space", "how big is the sun compared"],
+  "trends_geo": ["US","IN","GB"],
+  "wiki_top": true,
+  "wiki_top_langs": ["en","hi"],
+  "wiki_articles": ["Sun","Venus","Kármán line","Neutron star","Terminal velocity"],
+  "channel_stats": true
 }
