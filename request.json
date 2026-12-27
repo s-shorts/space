@@ -1,10 +1,6 @@
-{
- "id": "2026-12-27-1110-nexus2",
- "region": "US",
- "shorts_only": true,
- "youtube_queries": ["A Second Sun Appeared Over a City. Looking at It Was the Mistake","The First Footprint on the Moon Could Outlast Humanity","There's a Real Chance You Could Walk Through a Wall","We Searched 100,000 Galaxies for Alien Empires. We Found Zero.","If Your Helmet Breaks in Space, You Have 90 Seconds to Live","Space Junk Smaller Than a Marble Could Trap Us on Earth","Driving Your Car to the Nearest Star Would Take 47 Million Years","Point a Flashlight at the Sky and Its Light Never Stops","your phone gps would be wrong without einstein","gps relativity 38 microseconds 10 km per day","why does gps need relativity","einstein gps phone shorts"],
- "suggest": ["gps relativity","gps and einstein","why gps needs relativity","gps time dilation","does gps use relativity","gps satellite clocks"],
- "reddit_queries": ["gps relativity time dilation"],
- "wiki_articles": ["Error analysis for the Global Positioning System","Time dilation","Global Positioning System","Gravitational time dilation"],
- "channel_stats": true
-}
+{"id":"2026-12-27-1450-similar","region":"US","compare_region":"IN","shorts_only":true,
+"youtube_queries":["what does space smell like shorts","mars sunset blue shorts","can you hear sound on mars shorts","astronauts snoring in space","can you swim in space shorts","astronaut space smell burnt steak","what happens if you sneeze or hiccup in space","space facts that sound fake shorts","what if the sun disappeared for 8 minutes shorts","astronaut cooking food in space shorts","what would happen if you stood on the moon shorts","everyday thing in space shorts"],
+"suggest":["space smells","mars sunset","sound on mars","astronaut sleeping","does space smell","can you cry on mars"],
+"reddit_queries":["space smell astronaut","mars sunset blue","astronaut weird space"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Smell of space","Mars","Sound in space","Space food"],"channel_stats":true}
