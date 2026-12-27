@@ -1,15 +1,10 @@
 {
- "id": "2026-12-27-1050-nexus",
+ "id": "2026-12-27-1110-nexus2",
  "region": "US",
- "compare_region": "IN",
  "shorts_only": true,
- "channels": ["SpaceNexus-x4k"],
- "youtube_queries": ["what if earth stopped orbiting the sun shorts","julius caesar last breath atoms","rain on titan shorts","gps time dilation phone relativity","lightning hotter than the sun","how long to fall into the sun","quadrantids 2027","how long to walk to the moon","atoms in your body stardust","space nexus shorts","earth falls into the sun 65 days","sunrise you are looking at the sun 8 minutes ago"],
- "suggest": ["what if earth stopped orbiting","julius caesar breath","rain on titan","gps time dilation","lightning hotter than sun","fall into the sun","quadrantids","walk to the moon","stardust in your body","space nexus"],
- "reddit_queries": ["earth stopped orbiting sun","caesar last breath","rain on other planets"],
- "trends_geo": ["US","IN","GB"],
- "wiki_top": true,
- "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Quadrantids","Titan (moon)","Time dilation","Lightning","Perihelion and aphelion"],
+ "youtube_queries": ["A Second Sun Appeared Over a City. Looking at It Was the Mistake","The First Footprint on the Moon Could Outlast Humanity","There's a Real Chance You Could Walk Through a Wall","We Searched 100,000 Galaxies for Alien Empires. We Found Zero.","If Your Helmet Breaks in Space, You Have 90 Seconds to Live","Space Junk Smaller Than a Marble Could Trap Us on Earth","Driving Your Car to the Nearest Star Would Take 47 Million Years","Point a Flashlight at the Sky and Its Light Never Stops","your phone gps would be wrong without einstein","gps relativity 38 microseconds 10 km per day","why does gps need relativity","einstein gps phone shorts"],
+ "suggest": ["gps relativity","gps and einstein","why gps needs relativity","gps time dilation","does gps use relativity","gps satellite clocks"],
+ "reddit_queries": ["gps relativity time dilation"],
+ "wiki_articles": ["Error analysis for the Global Positioning System","Time dilation","Global Positioning System","Gravitational time dilation"],
  "channel_stats": true
 }
