@@ -1,50 +1,15 @@
 {
- "id": "2026-12-26-1800-trending",
+ "id": "2026-12-27-1050-nexus",
  "region": "US",
  "compare_region": "IN",
  "shorts_only": true,
- "youtube_queries": [
-  "planet nine",
-  "planet nine AI discovery",
-  "curiosity rover milestone",
-  "IM1 meteorite interstellar",
-  "signal from star 11.5 light years",
-  "quadrantids 2027",
-  "hubble reentry",
-  "roman space telescope first images",
-  "starship catch upper stage",
-  "comet december 2026"
- ],
- "suggest": [
-  "planet nine",
-  "curiosity rover",
-  "interstellar meteorite",
-  "quadrantid meteor shower",
-  "space news today"
- ],
- "reddit_queries": [
-  "planet nine",
-  "curiosity rover",
-  "IM1 meteor",
-  "space news"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
+ "channels": ["SpaceNexus-x4k"],
+ "youtube_queries": ["what if earth stopped orbiting the sun shorts","julius caesar last breath atoms","rain on titan shorts","gps time dilation phone relativity","lightning hotter than the sun","how long to fall into the sun","quadrantids 2027","how long to walk to the moon","atoms in your body stardust","space nexus shorts","earth falls into the sun 65 days","sunrise you are looking at the sun 8 minutes ago"],
+ "suggest": ["what if earth stopped orbiting","julius caesar breath","rain on titan","gps time dilation","lightning hotter than sun","fall into the sun","quadrantids","walk to the moon","stardust in your body","space nexus"],
+ "reddit_queries": ["earth stopped orbiting sun","caesar last breath","rain on other planets"],
+ "trends_geo": ["US","IN","GB"],
  "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Planet Nine",
-  "Curiosity (rover)",
-  "CNEOS 2014-01-08",
-  "Quadrantids",
-  "YZ Ceti",
-  "Hubble Space Telescope"
- ],
+ "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Quadrantids","Titan (moon)","Time dilation","Lightning","Perihelion and aphelion"],
  "channel_stats": true
 }
