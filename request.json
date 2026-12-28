@@ -1,12 +1,52 @@
 {
-  "id": "2026-12-28-1115-nexus2",
-  "region": "US",
-  "compare_region": "IN",
-  "youtube_queries": ["why is the night sky dark", "olbers paradox", "night sky should be bright infinite universe", "cosmic microwave background shorts", "oldest light in the universe", "moon footprints last millions of years", "if the universe was infinite", "what is behind the stars", "farthest thing you can see with your eyes", "big bang glow everywhere"],
-  "shorts_only": true,
-  "suggest": ["why is the night sky", "why is space dark", "why is the sky dark at night", "if the universe is infinite why"],
-  "reddit_queries": ["olbers paradox", "why is the night sky dark"],
-  "trends_geo": ["US", "IN", "GB"],
-  "wiki_articles": ["Olbers' paradox", "Cosmic microwave background", "Observable universe", "MoM-z14"],
-  "channel_stats": true
+ "id": "2026-12-28-1450-similar",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "mars blue sunset shorts",
+  "new year earth speed shorts",
+  "how far earth travels in a year shorts",
+  "do astronauts snore in space",
+  "astronauts can't walk after landing shorts",
+  "blue sunset on mars",
+  "what happens if you cry on the moon shorts",
+  "new year's eve space facts",
+  "first sunrise of the year space",
+  "what would you hear on mars",
+  "earth orbit one year distance shorts",
+  "what if the moon had a atmosphere"
+ ],
+ "shorts_only": true,
+ "suggest": [
+  "mars sunset",
+  "new year earth",
+  "earth travels",
+  "astronauts new year",
+  "sunset on",
+  "why is the sunset blue on",
+  "time on mars",
+  "a day on"
+ ],
+ "reddit_queries": [
+  "mars sunset blue",
+  "earth travels through space new year",
+  "astronauts new year"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Sunset",
+  "Mars",
+  "Perihelion and aphelion",
+  "New Year's Eve"
+ ],
+ "channel_stats": true
 }
