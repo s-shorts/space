@@ -1,15 +1,12 @@
 {
-  "id": "2026-12-28-1050-nexus",
+  "id": "2026-12-28-1115-nexus2",
   "region": "US",
   "compare_region": "IN",
-  "channels": ["SpaceNexus-x4k"],
-  "youtube_queries": ["space nexus shorts", "a teaspoon of neutron star", "how long would you survive on Venus", "if you fell through the earth", "meteor fireball second sun city", "first footprint on the moon last", "walk through a wall quantum", "sunset on mars color", "what if the moon disappeared", "your body in vacuum of space seconds", "falling into jupiter", "why is the sky dark at night"],
+  "youtube_queries": ["why is the night sky dark", "olbers paradox", "night sky should be bright infinite universe", "cosmic microwave background shorts", "oldest light in the universe", "moon footprints last millions of years", "if the universe was infinite", "what is behind the stars", "farthest thing you can see with your eyes", "big bang glow everywhere"],
   "shorts_only": true,
-  "suggest": ["how long would you survive on", "if you fell into", "what would happen if you touched", "teaspoon of", "how far can you see", "could you walk on"],
-  "reddit_queries": ["space fact blew my mind", "how long would you survive in space", "neutron star teaspoon"],
+  "suggest": ["why is the night sky", "why is space dark", "why is the sky dark at night", "if the universe is infinite why"],
+  "reddit_queries": ["olbers paradox", "why is the night sky dark"],
   "trends_geo": ["US", "IN", "GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en", "hi"],
-  "wiki_articles": ["Neutron star", "Surface of Venus", "Fireball", "Quantum tunnelling", "Footprints on the Moon"],
+  "wiki_articles": ["Olbers' paradox", "Cosmic microwave background", "Observable universe", "MoM-z14"],
   "channel_stats": true
 }
