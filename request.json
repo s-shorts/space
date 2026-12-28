@@ -1,7 +1,1 @@
-{"id":"2026-12-28-1745-trending","region":"US","compare_region":"IN","shorts_only":true,
-"youtube_queries":["space news this week","asteroid close approach","new year sky 2027","james webb new discovery","black hole discovery","comet visible tonight","NASA announces","earth science record","Artemis moon","Betelgeuse","interstellar object","supernova"],
-"suggest":["asteroid","comet","nasa just","space news","black hole","webb telescope"],
-"reddit_queries":["space discovery","NASA","astronomy"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Quadrantids","3I/ATLAS","Betelgeuse","Artemis II","Comet"],
-"channel_stats":true}
+{"id": "2026-12-28-1815-nexus", "region": "US", "shorts_only": true, "youtube_queries": ["space station cooling pump spacewalk", "ISS ammonia leak", "space station spacewalk repair", "Space Nexus", "astronauts vise grips"], "suggest": ["space station spacewalk", "iss cooling"], "reddit_queries": ["ISS spacewalk pump"], "trends_geo": ["US", "IN", "GB"], "wiki_top": true, "wiki_articles": ["International Space Station"], "channel_stats": true, "channels": ["SpaceNexus-x4k"]}
