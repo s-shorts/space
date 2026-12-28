@@ -1,52 +1,7 @@
-{
- "id": "2026-12-28-1450-similar",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": [
-  "mars blue sunset shorts",
-  "new year earth speed shorts",
-  "how far earth travels in a year shorts",
-  "do astronauts snore in space",
-  "astronauts can't walk after landing shorts",
-  "blue sunset on mars",
-  "what happens if you cry on the moon shorts",
-  "new year's eve space facts",
-  "first sunrise of the year space",
-  "what would you hear on mars",
-  "earth orbit one year distance shorts",
-  "what if the moon had a atmosphere"
- ],
- "shorts_only": true,
- "suggest": [
-  "mars sunset",
-  "new year earth",
-  "earth travels",
-  "astronauts new year",
-  "sunset on",
-  "why is the sunset blue on",
-  "time on mars",
-  "a day on"
- ],
- "reddit_queries": [
-  "mars sunset blue",
-  "earth travels through space new year",
-  "astronauts new year"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Sunset",
-  "Mars",
-  "Perihelion and aphelion",
-  "New Year's Eve"
- ],
- "channel_stats": true
-}
+{"id":"2026-12-28-1745-trending","region":"US","compare_region":"IN","shorts_only":true,
+"youtube_queries":["space news this week","asteroid close approach","new year sky 2027","james webb new discovery","black hole discovery","comet visible tonight","NASA announces","earth science record","Artemis moon","Betelgeuse","interstellar object","supernova"],
+"suggest":["asteroid","comet","nasa just","space news","black hole","webb telescope"],
+"reddit_queries":["space discovery","NASA","astronomy"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Quadrantids","3I/ATLAS","Betelgeuse","Artemis II","Comet"],
+"channel_stats":true}
