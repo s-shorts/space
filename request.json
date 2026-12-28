@@ -1,7 +1,15 @@
-{"id":"2026-12-27-1750-trending","region":"US","compare_region":"IN","shorts_only":true,
-"youtube_queries":["quadrantids meteor shower 2027","mars odyssey final images","curiosity rover record mars","james webb 5 years","what is the biggest thing in the universe","asteroid 2027 close approach","meteor shower tonight","new year sky event 2027"],
-"suggest":["quadrantids","mars odyssey","curiosity rover","webb telescope"],
-"reddit_queries":["quadrantids","mars odyssey end of mission","curiosity record"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Quadrantids","2001 Mars Odyssey","Curiosity (rover)","James Webb Space Telescope"],
-"channel_stats":true}
+{
+  "id": "2026-12-28-1050-nexus",
+  "region": "US",
+  "compare_region": "IN",
+  "channels": ["SpaceNexus-x4k"],
+  "youtube_queries": ["space nexus shorts", "a teaspoon of neutron star", "how long would you survive on Venus", "if you fell through the earth", "meteor fireball second sun city", "first footprint on the moon last", "walk through a wall quantum", "sunset on mars color", "what if the moon disappeared", "your body in vacuum of space seconds", "falling into jupiter", "why is the sky dark at night"],
+  "shorts_only": true,
+  "suggest": ["how long would you survive on", "if you fell into", "what would happen if you touched", "teaspoon of", "how far can you see", "could you walk on"],
+  "reddit_queries": ["space fact blew my mind", "how long would you survive in space", "neutron star teaspoon"],
+  "trends_geo": ["US", "IN", "GB"],
+  "wiki_top": true,
+  "wiki_top_langs": ["en", "hi"],
+  "wiki_articles": ["Neutron star", "Surface of Venus", "Fireball", "Quantum tunnelling", "Footprints on the Moon"],
+  "channel_stats": true
+}
