@@ -1,50 +1,14 @@
 {
- "id": "2026-12-29-1450-similar",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": [
-  "astronaut shorts",
-  "space facts shorts",
-  "what happens in space shorts",
-  "astronauts crumbs space",
-  "astronauts toothpaste space",
-  "water drop in space",
-  "bread in space astronauts",
-  "astronauts blink space",
-  "earth science shorts",
-  "what if earth shorts",
-  "astronauts eat space shorts",
-  "ice in space shorts"
- ],
- "shorts_only": true,
- "suggest": [
-  "astronauts can't",
-  "why astronauts",
-  "in space you can't",
-  "what happens if you in space",
-  "can you in space"
- ],
- "reddit_queries": [
-  "astronauts weird fact",
-  "space everyday life iss",
-  "earth science surprising"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Space food",
-  "Weightlessness",
-  "Space adaptation syndrome",
-  "Microgravity",
-  "International Space Station"
- ],
- "channel_stats": true
+  "id": "2026-12-29-1750-trending",
+  "region": "US",
+  "compare_region": "IN",
+  "youtube_queries": ["wolf moon january 2027","comet visible now december 2026","solar storm aurora tonight","asteroid close approach this week","webb telescope new discovery","Starship launch","Artemis III","Betelgeuse","space news today","earth rotation slowing record shortest day","new year 2027 sky","largest black hole discovered"],
+  "shorts_only": true,
+  "suggest": ["full moon january 2027","comet tonight","asteroid 2027","space news","is the earth","solar storm","what happens on january 2"],
+  "reddit_queries": ["space discovery this week","astronomy tonight","nasa news"],
+  "trends_geo": ["US","IN","GB"],
+  "wiki_top": true,
+  "wiki_top_langs": ["en","hi"],
+  "wiki_articles": ["Wolf Moon","Asteroid 2024 YR4","Betelgeuse","Starship","Jupiter","Comet"],
+  "channel_stats": true
 }
