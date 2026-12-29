@@ -1,7 +1,50 @@
-{"id":"2026-12-29-1045-nexus","region":"US","compare_region":"IN","shorts_only":true,
-"youtube_queries":["atoms in your body are 13.8 billion years old","you breathe in space dust every day","cosmic dust falls on earth every day","the moon is moving away from earth fingernail","what if you fell into the sun","how fast does a raindrop fall vs meteor","you are made of stardust","earth is slowing down days getting longer","how hot is lightning vs sun","if you stood on the moon without a suit","space nexus shorts","if you hold your breath in space"],
-"suggest":["you are made of","your body atoms","if you stood on","the moon is moving away","earth days getting longer","space dust falls on earth"],
-"reddit_queries":["atoms in your body from stars","space dust on earth every day"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Cosmic dust","Lunar distance (astronomy)","Tidal acceleration","Nucleosynthesis","Leap second"],
-"channel_stats":true,"channels":["SpaceNexus-x4k"]}
+{
+ "id": "2026-12-29-1450-similar",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "astronaut shorts",
+  "space facts shorts",
+  "what happens in space shorts",
+  "astronauts crumbs space",
+  "astronauts toothpaste space",
+  "water drop in space",
+  "bread in space astronauts",
+  "astronauts blink space",
+  "earth science shorts",
+  "what if earth shorts",
+  "astronauts eat space shorts",
+  "ice in space shorts"
+ ],
+ "shorts_only": true,
+ "suggest": [
+  "astronauts can't",
+  "why astronauts",
+  "in space you can't",
+  "what happens if you in space",
+  "can you in space"
+ ],
+ "reddit_queries": [
+  "astronauts weird fact",
+  "space everyday life iss",
+  "earth science surprising"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Space food",
+  "Weightlessness",
+  "Space adaptation syndrome",
+  "Microgravity",
+  "International Space Station"
+ ],
+ "channel_stats": true
+}
