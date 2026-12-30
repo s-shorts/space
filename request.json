@@ -1,30 +1,34 @@
 {
- "id": "2026-12-30-1450-similar",
+ "id": "2026-12-30-1750-trending",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "golf ball on the moon",
-  "hammer and feather moon",
-  "astronauts toothpaste space",
-  "Gemini 3 sandwich",
-  "astronaut floats away",
-  "sound on the moon",
-  "dropped phone in space",
-  "throw a baseball in space",
-  "water balloon in space",
-  "snow in space",
-  "astronaut sneeze helmet",
-  "space station fastest sunrise"
+  "space news this week",
+  "asteroid close approach",
+  "solar storm",
+  "Artemis III rocket",
+  "earth rotation shorter day",
+  "comet 2027",
+  "ISS astronaut",
+  "black hole discovery",
+  "Moon news",
+  "Mars discovery",
+  "Voyager",
+  "earthquake space"
  ],
  "shorts_only": true,
  "suggest": [
-  "astronauts can't",
-  "what happens if you throw",
-  "on the moon you could",
-  "in space you can't"
+  "asteroid",
+  "solar storm",
+  "earth spinning faster",
+  "comet",
+  "new planet",
+  "moon"
  ],
  "reddit_queries": [
-  "astronaut space fact"
+  "space news",
+  "astronomy discovery",
+  "NASA"
  ],
  "trends_geo": [
   "US",
@@ -37,8 +41,11 @@
   "hi"
  ],
  "wiki_articles": [
-  "Apollo 15",
-  "Alan Shepard"
+  "Quadrantids",
+  "Solar cycle 25",
+  "Artemis III",
+  "Voyager 1",
+  "Perihelion and aphelion"
  ],
  "channel_stats": true
 }
