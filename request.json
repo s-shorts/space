@@ -1,14 +1,13 @@
 {
-  "id": "2026-12-29-1750-trending",
-  "region": "US",
-  "compare_region": "IN",
-  "youtube_queries": ["wolf moon january 2027","comet visible now december 2026","solar storm aurora tonight","asteroid close approach this week","webb telescope new discovery","Starship launch","Artemis III","Betelgeuse","space news today","earth rotation slowing record shortest day","new year 2027 sky","largest black hole discovered"],
-  "shorts_only": true,
-  "suggest": ["full moon january 2027","comet tonight","asteroid 2027","space news","is the earth","solar storm","what happens on january 2"],
-  "reddit_queries": ["space discovery this week","astronomy tonight","nasa news"],
-  "trends_geo": ["US","IN","GB"],
-  "wiki_top": true,
-  "wiki_top_langs": ["en","hi"],
-  "wiki_articles": ["Wolf Moon","Asteroid 2024 YR4","Betelgeuse","Starship","Jupiter","Comet"],
-  "channel_stats": true
+ "id": "2026-12-30-1041-spacenexus",
+ "region": "US", "compare_region": "IN",
+ "channels": ["SpaceNexus-x4k"],
+ "shorts_only": true,
+ "youtube_queries": ["space nexus shorts", "what happens if you fall into the sun", "you are standing on earth moving", "if the moon disappeared", "how big is the universe shorts", "what would you see falling into a black hole", "earth spinning faster shorts", "what if the sun disappeared for 8 minutes", "astronaut danger seconds shorts", "neutron star teaspoon weighs"],
+ "suggest": ["what if the sun", "what would happen if the moon", "if you fell into", "what happens to your body in space"],
+ "reddit_queries": ["space fact blew my mind", "what if earth", "shower thought universe"],
+ "trends_geo": ["US","IN","GB"],
+ "wiki_top": true, "wiki_top_langs": ["en","hi"],
+ "wiki_articles": ["Neutron star","Heat death of the universe","Sun","Roche limit","Event horizon"],
+ "channel_stats": true
 }
