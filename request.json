@@ -1,13 +1,44 @@
 {
- "id": "2026-12-30-1041-spacenexus",
- "region": "US", "compare_region": "IN",
- "channels": ["SpaceNexus-x4k"],
+ "id": "2026-12-30-1450-similar",
+ "region": "US",
+ "compare_region": "IN",
+ "youtube_queries": [
+  "golf ball on the moon",
+  "hammer and feather moon",
+  "astronauts toothpaste space",
+  "Gemini 3 sandwich",
+  "astronaut floats away",
+  "sound on the moon",
+  "dropped phone in space",
+  "throw a baseball in space",
+  "water balloon in space",
+  "snow in space",
+  "astronaut sneeze helmet",
+  "space station fastest sunrise"
+ ],
  "shorts_only": true,
- "youtube_queries": ["space nexus shorts", "what happens if you fall into the sun", "you are standing on earth moving", "if the moon disappeared", "how big is the universe shorts", "what would you see falling into a black hole", "earth spinning faster shorts", "what if the sun disappeared for 8 minutes", "astronaut danger seconds shorts", "neutron star teaspoon weighs"],
- "suggest": ["what if the sun", "what would happen if the moon", "if you fell into", "what happens to your body in space"],
- "reddit_queries": ["space fact blew my mind", "what if earth", "shower thought universe"],
- "trends_geo": ["US","IN","GB"],
- "wiki_top": true, "wiki_top_langs": ["en","hi"],
- "wiki_articles": ["Neutron star","Heat death of the universe","Sun","Roche limit","Event horizon"],
+ "suggest": [
+  "astronauts can't",
+  "what happens if you throw",
+  "on the moon you could",
+  "in space you can't"
+ ],
+ "reddit_queries": [
+  "astronaut space fact"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Apollo 15",
+  "Alan Shepard"
+ ],
  "channel_stats": true
 }
