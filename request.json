@@ -1,55 +1,6 @@
-{
- "id": "2026-12-31-1050-nexus",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": [
-  "how much does a cloud weigh",
-  "cloud weighs 1 million pounds",
-  "throw a ball into space escape velocity",
-  "how fast to throw a ball to leave earth",
-  "space station 16 sunrises a day",
-  "new year's eve in space astronauts",
-  "earth days getting shorter 2026",
-  "lightning hotter than the sun",
-  "what if you fell off the space station",
-  "thunderstorm cloud weighs elephants",
-  "space nexus shorts",
-  "new year space facts"
- ],
- "shorts_only": true,
- "suggest": [
-  "how much does a cloud",
-  "throw a ball into",
-  "space station new year",
-  "why dont clouds fall",
-  "earth is moving",
-  "how fast is earth"
- ],
- "reddit_queries": [
-  "how much does a cloud weigh",
-  "escape velocity throw ball",
-  "astronauts new year's eve"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Cloud",
-  "Escape velocity",
-  "International Space Station",
-  "Leap second",
-  "Cumulonimbus cloud",
-  "Lightning"
- ],
- "channel_stats": true,
- "channels": [
-  "SpaceNexus-x4k"
- ]
-}
+{"id":"2026-12-31-1450-similar","region":"US","compare_region":"IN","shorts_only":true,
+"youtube_queries":["astronaut floats away","golf ball on the moon","what happens if you let go of the space station","astronaut lost tool in space","space facts shorts","what if earth shorts","ball dropped in space","astronaut spacewalk shorts","earth from space shorts","moon landing shorts"],
+"suggest":["astronaut floats","golf on the moon","spacewalk","why astronauts"],
+"reddit_queries":["spacewalk","moon golf","astronaut lost"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Alan Shepard","Extravehicular activity","Apollo 14","Tool bag"],"channel_stats":true}
