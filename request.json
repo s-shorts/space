@@ -1,45 +1,26 @@
 {
- "id": "2026-12-31-1750-trending",
+ "id": "2026-12-31-1815-trending-b",
  "region": "US",
- "compare_region": "IN",
  "shorts_only": true,
  "youtube_queries": [
-  "space news today",
-  "new year 2027 space",
-  "earth spinning faster 2027",
-  "asteroid 2027 close approach",
-  "comet january 2027",
-  "nasa discovery this week",
-  "new year's eve space fact",
-  "sun solar storm december 2026"
+  "earth lap around the sun new year",
+  "earth speed 30 km/s around the sun",
+  "why leap year earth orbit",
+  "earth is not back where it started new year",
+  "earth orbit 940 million km"
  ],
  "suggest": [
-  "space news",
-  "earth in 2027",
-  "new year space",
-  "will earth",
-  "asteroid hit earth 2027"
- ],
- "reddit_queries": [
-  "space discovery",
-  "nasa"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
+  "leap year why",
+  "earth orbit new year",
+  "how far does earth travel in a year"
  ],
  "wiki_articles": [
-  "Quadrantids",
-  "Comet",
-  "Solar cycle 25",
-  "Betelgeuse",
-  "Apophis"
+  "Leap year",
+  "Sidereal year",
+  "Tropical year"
+ ],
+ "channels": [
+  "SpaceNexus-x4k"
  ],
  "channel_stats": true
 }
