@@ -1,34 +1,34 @@
 {
- "id": "2026-12-30-1750-trending",
+ "id": "2026-12-31-1050-nexus",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "space news this week",
-  "asteroid close approach",
-  "solar storm",
-  "Artemis III rocket",
-  "earth rotation shorter day",
-  "comet 2027",
-  "ISS astronaut",
-  "black hole discovery",
-  "Moon news",
-  "Mars discovery",
-  "Voyager",
-  "earthquake space"
+  "how much does a cloud weigh",
+  "cloud weighs 1 million pounds",
+  "throw a ball into space escape velocity",
+  "how fast to throw a ball to leave earth",
+  "space station 16 sunrises a day",
+  "new year's eve in space astronauts",
+  "earth days getting shorter 2026",
+  "lightning hotter than the sun",
+  "what if you fell off the space station",
+  "thunderstorm cloud weighs elephants",
+  "space nexus shorts",
+  "new year space facts"
  ],
  "shorts_only": true,
  "suggest": [
-  "asteroid",
-  "solar storm",
-  "earth spinning faster",
-  "comet",
-  "new planet",
-  "moon"
+  "how much does a cloud",
+  "throw a ball into",
+  "space station new year",
+  "why dont clouds fall",
+  "earth is moving",
+  "how fast is earth"
  ],
  "reddit_queries": [
-  "space news",
-  "astronomy discovery",
-  "NASA"
+  "how much does a cloud weigh",
+  "escape velocity throw ball",
+  "astronauts new year's eve"
  ],
  "trends_geo": [
   "US",
@@ -41,11 +41,15 @@
   "hi"
  ],
  "wiki_articles": [
-  "Quadrantids",
-  "Solar cycle 25",
-  "Artemis III",
-  "Voyager 1",
-  "Perihelion and aphelion"
+  "Cloud",
+  "Escape velocity",
+  "International Space Station",
+  "Leap second",
+  "Cumulonimbus cloud",
+  "Lightning"
  ],
- "channel_stats": true
+ "channel_stats": true,
+ "channels": [
+  "SpaceNexus-x4k"
+ ]
 }
