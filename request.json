@@ -1,6 +1,45 @@
-{"id":"2026-12-31-1450-similar","region":"US","compare_region":"IN","shorts_only":true,
-"youtube_queries":["astronaut floats away","golf ball on the moon","what happens if you let go of the space station","astronaut lost tool in space","space facts shorts","what if earth shorts","ball dropped in space","astronaut spacewalk shorts","earth from space shorts","moon landing shorts"],
-"suggest":["astronaut floats","golf on the moon","spacewalk","why astronauts"],
-"reddit_queries":["spacewalk","moon golf","astronaut lost"],
-"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
-"wiki_articles":["Alan Shepard","Extravehicular activity","Apollo 14","Tool bag"],"channel_stats":true}
+{
+ "id": "2026-12-31-1750-trending",
+ "region": "US",
+ "compare_region": "IN",
+ "shorts_only": true,
+ "youtube_queries": [
+  "space news today",
+  "new year 2027 space",
+  "earth spinning faster 2027",
+  "asteroid 2027 close approach",
+  "comet january 2027",
+  "nasa discovery this week",
+  "new year's eve space fact",
+  "sun solar storm december 2026"
+ ],
+ "suggest": [
+  "space news",
+  "earth in 2027",
+  "new year space",
+  "will earth",
+  "asteroid hit earth 2027"
+ ],
+ "reddit_queries": [
+  "space discovery",
+  "nasa"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
+ ],
+ "wiki_articles": [
+  "Quadrantids",
+  "Comet",
+  "Solar cycle 25",
+  "Betelgeuse",
+  "Apophis"
+ ],
+ "channel_stats": true
+}
