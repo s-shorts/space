@@ -1,49 +1,8 @@
-{
- "id": "2027-01-01-1450-similar",
- "region": "US",
- "compare_region": "IN",
- "youtube_queries": [
-  "lightning hotter than the sun shorts",
-  "astronaut helmet water shorts",
-  "astronaut toothpaste space shorts",
-  "water ball in space shorts",
-  "boiling water in space shorts",
-  "astronaut floats away shorts",
-  "space facts that sound fake shorts",
-  "what happens to your body in space shorts",
-  "Earth facts shorts story",
-  "astronaut sneeze shorts",
-  "crying in space shorts",
-  "2027 space shorts"
- ],
- "shorts_only": true,
- "suggest": [
-  "lightning hotter than",
-  "astronauts can't",
-  "what happens if you in space",
-  "why astronauts",
-  "space shorts 2027"
- ],
- "reddit_queries": [
-  "astronaut weird thing space",
-  "lightning hotter than sun",
-  "space fact mind blowing"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
- ],
- "wiki_articles": [
-  "Lightning",
-  "Luca Parmitano",
-  "Weightlessness",
-  "Ball lightning"
- ],
- "channel_stats": true
-}
+{"id":"2027-01-01-1750-trending","region":"US","compare_region":"IN",
+"youtube_queries":["Jupiter opposition 2027","Jupiter brightest","Vera Rubin asteroids","Earth closest to the Sun January 3","Wolf supermoon January 2027","Rubin Observatory discovery","space discovery this week","comet 2027 visible","Venus Moon conjunction","James Webb new discovery"],
+"shorts_only":true,
+"suggest":["jupiter opposition","earth closest to the sun","rubin observatory","supermoon january","is there a comet"],
+"reddit_queries":["Jupiter opposition","Rubin Observatory asteroids","perihelion"],
+"trends_geo":["US","IN","GB"],"wiki_top":true,"wiki_top_langs":["en","hi"],
+"wiki_articles":["Jupiter","Vera C. Rubin Observatory","Perihelion and aphelion","Quadrantids","Opposition (astronomy)"],
+"channel_stats":true}
