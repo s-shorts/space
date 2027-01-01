@@ -1,34 +1,33 @@
 {
- "id": "2027-01-01-1050-nexus",
+ "id": "2027-01-01-1450-similar",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "saturn would float in water",
-  "saturn bathtub",
-  "planet that floats on water",
-  "lightning hotter than the sun",
-  "boil water mount everest",
-  "moon moving away fingernail",
-  "space facts you can picture",
-  "what if you fell into a black hole",
-  "earth tunnel fall through",
-  "sun is 1.3 million earths",
-  "venus day longer than year",
-  "how fast does the earth spin you"
+  "lightning hotter than the sun shorts",
+  "astronaut helmet water shorts",
+  "astronaut toothpaste space shorts",
+  "water ball in space shorts",
+  "boiling water in space shorts",
+  "astronaut floats away shorts",
+  "space facts that sound fake shorts",
+  "what happens to your body in space shorts",
+  "Earth facts shorts story",
+  "astronaut sneeze shorts",
+  "crying in space shorts",
+  "2027 space shorts"
  ],
  "shorts_only": true,
  "suggest": [
-  "saturn would float",
-  "saturn is less dense",
-  "the moon is moving away",
-  "lightning is hotter",
-  "water boils at",
-  "the sun is",
-  "earth spins at"
+  "lightning hotter than",
+  "astronauts can't",
+  "what happens if you in space",
+  "why astronauts",
+  "space shorts 2027"
  ],
  "reddit_queries": [
-  "saturn float water",
-  "moon drifting away"
+  "astronaut weird thing space",
+  "lightning hotter than sun",
+  "space fact mind blowing"
  ],
  "trends_geo": [
   "US",
@@ -41,14 +40,10 @@
   "hi"
  ],
  "wiki_articles": [
-  "Saturn",
   "Lightning",
-  "Lunar distance",
-  "Density",
-  "Venus"
+  "Luca Parmitano",
+  "Weightlessness",
+  "Ball lightning"
  ],
- "channel_stats": true,
- "channels": [
-  "SpaceNexus-x4k"
- ]
+ "channel_stats": true
 }
