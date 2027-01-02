@@ -1,24 +1,50 @@
 {
- "id": "2027-01-02-1130-nexus2",
+ "id": "2027-01-02-1450-similar",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "chelyabinsk meteor",
-  "chelyabinsk meteor shockwave windows",
-  "chelyabinsk meteor 2013 shorts",
-  "meteor shockwave delay sound",
-  "asteroid flash then shockwave",
-  "meteor explosion shorts"
+  "fire a gun in space",
+  "you breathe air dinosaurs breathed",
+  "teaspoon of neutron star",
+  "footprints on the moon last",
+  "astronaut tether snaps",
+  "Kola superdeep borehole",
+  "coin dropped from space",
+  "Earth's core hotter than the sun",
+  "drop a ball on the moon",
+  "what if you jumped on the moon",
+  "how fast is a falling raindrop",
+  "man stuck in the air ISS toolbag"
  ],
  "shorts_only": true,
  "suggest": [
-  "chelyabinsk meteor",
-  "chelyabinsk meteor how big",
-  "meteor shockwave"
+  "bullet in space",
+  "astronauts can't",
+  "moon footprints",
+  "if you fell through the earth",
+  "the air you breathe"
+ ],
+ "reddit_queries": [
+  "space fact mind blown",
+  "earth fact shorts",
+  "astronaut story"
+ ],
+ "trends_geo": [
+  "US",
+  "IN",
+  "GB"
+ ],
+ "wiki_top": true,
+ "wiki_top_langs": [
+  "en",
+  "hi"
  ],
  "wiki_articles": [
-  "Chelyabinsk meteor",
-  "Tunguska event"
+  "Footprints on the Moon",
+  "Kola Superdeep Borehole",
+  "Neutron star",
+  "Apollo 11",
+  "Fulgurite"
  ],
- "wiki_top": false
+ "channel_stats": true
 }
