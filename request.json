@@ -1,50 +1,24 @@
 {
- "id": "2027-01-02-1050-nexus",
+ "id": "2027-01-02-1130-nexus2",
  "region": "US",
  "compare_region": "IN",
  "youtube_queries": [
-  "continents move as fast as fingernails grow",
-  "how fast do continents move",
-  "himalayas still rising india moving",
-  "lightning hotter than the sun",
-  "how long to walk to the moon",
-  "how long to drive to the moon",
-  "space nexus shorts",
-  "earth facts you can feel shorts",
-  "space facts about you shorts",
-  "tectonic plates speed shorts"
+  "chelyabinsk meteor",
+  "chelyabinsk meteor shockwave windows",
+  "chelyabinsk meteor 2013 shorts",
+  "meteor shockwave delay sound",
+  "asteroid flash then shockwave",
+  "meteor explosion shorts"
  ],
  "shorts_only": true,
  "suggest": [
-  "continents move",
-  "fingernails grow as fast as",
-  "walk to the moon",
-  "is india moving",
-  "how fast is india moving"
- ],
- "reddit_queries": [
-  "continents move fingernails",
-  "himalayas rising"
- ],
- "trends_geo": [
-  "US",
-  "IN",
-  "GB"
- ],
- "wiki_top": true,
- "wiki_top_langs": [
-  "en",
-  "hi"
+  "chelyabinsk meteor",
+  "chelyabinsk meteor how big",
+  "meteor shockwave"
  ],
  "wiki_articles": [
-  "Plate tectonics",
-  "Himalayas",
-  "Lightning",
-  "Moon",
-  "Indian Plate"
+  "Chelyabinsk meteor",
+  "Tunguska event"
  ],
- "channel_stats": true,
- "channels": [
-  "SpaceNexus-x4k"
- ]
+ "wiki_top": false
 }
